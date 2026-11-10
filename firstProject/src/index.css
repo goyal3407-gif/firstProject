@@ -1,0 +1,57 @@
+/* Base styles for the React counter app — mobile responsive */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #f6f6f6;
+  color: #111;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+#root h1 {
+  margin: 0;
+  font-size: clamp(28px, 8vw, 48px);
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+
+#root button {
+  min-height: 48px;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: #646cff;
+  color: #fff;
+  cursor: pointer;
+}
+
+#root button:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 16px 12px;
+    gap: 16px;
+  }
+  #root button {
+    width: 100%;
+    max-width: 320px;
+  }
+}
