@@ -2,6 +2,9 @@
 // Leave liveMode false until the release checklist is complete.
 export const COMPANY = {
   liveMode: false,
+  theme: "forest", // forest | navy | graphite | sand
+  careerEnquiries: false, // enable only with owner approval
+  pwa: false, // optional offline public fallback; requires HTTPS and production build
   seoLaunch: false, // enable only after real company details and content approval
   streetAddress: "",
   addressLocality: "",

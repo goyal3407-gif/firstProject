@@ -1,6 +1,12 @@
 import {COMPANY as C} from './config.js';
 import {guides,solutions} from './editorial.js';
 const core=[
+ ['design','design-studio','Interior design and finish studio','Explore an illustrative room, ceiling lighting, finishes and a configurable budget.','استوديو التصميم والتشطيبات','استكشف غرفة توضيحية وإضاءة السقف والتشطيبات والميزانية.'],
+ ['catalogue','catalogue','Interior finishing service catalogue','Explore a printable overview of gypsum, false ceilings and painting services.','كتالوج خدمات التشطيبات','استكشف نظرة قابلة للطباعة على خدمات الجبس والأسقف والدهان.'],
+ ['visit','site-inspection','Request a site inspection','Prepare a site inspection request with a preferred date and project scope.','طلب معاينة الموقع','جهز طلب معاينة الموقع بالتاريخ المفضل ونطاق المشروع.'],
+ ['assistant','project-assistant','Guided interior project assistant','Find suitable interior services using a simple guided project finder.','مساعد المشروع الداخلي','اعثر على الخدمات المناسبة من خلال دليل المشروع.'],
+ ['careers','careers','Careers and general interest','See whether general career enquiries are available; no current vacancies advertised.','الوظائف وإبداء الاهتمام','تحقق من توفر استفسارات التوظيف العامة دون وظائف معلنة.'],
+ ['terms','terms','Website use and estimates','Read the limitations of project estimates, requests and design concepts.','استخدام الموقع والتقديرات','اقرأ حدود التقديرات والطلبات والتصاميم التوضيحية.'],
  ['index','','Interior finishing, gypsum & ceilings','Explore gypsum partitions, false ceilings and painting for residential and commercial interiors in the UAE.','التشطيبات الداخلية والجبس والأسقف','استكشف قواطع الجبس والأسقف المستعارة والدهان للمساحات السكنية والتجارية في الإمارات.'],
  ['services','services','Interior finishing services','Compare gypsum, false ceiling and painting services and prepare a project quotation request.','خدمات التشطيبات الداخلية','قارن خدمات الجبس والأسقف المستعارة والدهان وجهز طلب عرض سعر.'],
  ['gypsum','services/gypsum','Gypsum partitions & drywall','Explore partition systems, board layers and surface area planning for interior projects.','قواطع الجبس والجدران الجافة','استكشف أنظمة القواطع وطبقات الألواح وتخطيط مساحات الأسطح.'],

@@ -14,7 +14,7 @@ function Field({state,setState,keyName,label,type='text',required=false}){
  return <label className="wizard-field">{label}{type==='textarea'?<textarea rows={4} {...props}/>:<input type={type} {...props} {...extras}/>}</label>;
 }
 function Consent({state,setState,lang}){return <label className="check"><input type="checkbox" required checked={state.agree} onChange={e=>setState(s=>({...s,agree:e.target.checked}))}/><span>{W[lang].agree} <a href={pathFor(lang,"privacy")} target="_blank" rel="noopener noreferrer" className="privacy-link">{lang==='ar'?'الخصوصية':'Privacy'}</a></span></label>}
-function Result({msg,lang,isSupport=false}){
+export function Result({msg,lang,isSupport=false}){
  const t=W[lang],ar=lang==='ar',ref=useRef(null),[copied,setCopied]=useState(false),[status,setStatus]=useState('idle'),[copyError,setCopyError]=useState(false),busy=useRef(false);
  useEffect(()=>{setCopied(false);setStatus('idle');ref.current?.scrollIntoView({block:'nearest'})},[msg]);
  const mail=isSupport?C.supportEmail||C.email:C.email;const hasMail=Boolean(C.liveMode&&C.name&&validEmail(mail));const ready=emailReady(isSupport);const wa=C.liveMode&&C.name&&VALID_WHATSAPP?whatsappUrl(C.whatsapp,msg):null;
