@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {calculateBOQ,boqDefaults,boqCSV,normalizeBoard} from '../src/platinum-utils.js';
+test('quantity worksheet calculates flat ceiling and net walls',()=>{const r=calculateBOQ(boqDefaults);assert.equal(r.ceiling,20);assert.ok(Math.abs(r.wall-47.4)<1e-8);assert.equal(r.boardCount,8);assert.equal(r.paintLitres,10.5);assert.match(boqCSV(r),/Single-layer ceiling boards,8,boards/)});
+test('invalid dimensions and unrealistic openings are rejected',()=>{for(const p of [{length:''},{height:0},{openings:1000},{coverage:0},{waste:31},{coats:1.5},{width:'NaN'}])assert.equal(calculateBOQ({...boqDefaults,...p}),null)});
+test('board storage bounded and sanitized',()=>{const b=normalizeBoard(Array.from({length:12},()=>({name:'x'.repeat(100),design:{wall:100}})));assert.equal(b.length,8);assert.equal(b[0].name.length,60);assert.equal(b[0].design.wall,0);assert.deepEqual(normalizeBoard(null),[])});

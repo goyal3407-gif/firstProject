@@ -1,0 +1,11 @@
+Desktop {'heroLoaded': True, 'heroWidth': 873, 'heroHeight': 648, 'naturalWidth': 1036, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '18px'}
+Widescreen {'heroLoaded': True, 'heroWidth': 1168, 'heroHeight': 840, 'naturalWidth': 1382, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '18px'}
+UltraWide {'heroLoaded': True, 'heroWidth': 1200, 'heroHeight': 840, 'naturalWidth': 1843, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '18px'}
+Arabic_Desktop {'heroLoaded': True, 'heroWidth': 873, 'heroHeight': 648, 'naturalWidth': 1036, 'overflow': False}
+Mobile {'heroLoaded': True, 'heroWidth': 339, 'heroHeight': 273, 'naturalWidth': 366, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '16px'}
+Arabic_Mobile {'heroLoaded': True, 'heroWidth': 339, 'heroHeight': 273, 'naturalWidth': 366, 'overflow': False}
+Navbar preference, equivalent route hrefs, menu interaction passed in harness []

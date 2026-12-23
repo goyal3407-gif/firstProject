@@ -1,6 +1,13 @@
-# UAE Contractor V12 — Architectural Digital Experience
+# UAE Contractor V13 — Platinum Edition
 
 Static React/Vite bilingual contractor site with 66 language-specific routes (33 × EN/AR), a commercial toolkit, and a build-time HTML SEO engine. V9 separates client page entries, optimizes responsive imagery, and refines the luxury architectural design. No authentication, custom backend, database, or runtime Node server.
+
+## V13 additions
+- The existing 66 bilingual routes and V12 motion/quotation tools remain. On `/en/design-studio/` and `/ar/design-studio/`, a dependency-free Canvas perspective renderer is activated explicitly; it redraws on control or size changes, not continuously. It is schematic, not a physically rendered model or 360-degree tour.
+- Save up to eight finish schemes on the device, restore or remove them, open shareable design links and export a text brief. Local storage is optional; do not put personal information in the design name.
+- Indicative quantity worksheet for one rectangular room. Flat, single-layer ceiling boards and net wall paint only. Product coverage, board dimensions and allowance are user-controlled assumptions; export CSV. It is not an engineered BOQ, quote or order.
+- Existing GitHub Pages workflow remains. Set GitHub Pages source to GitHub Actions, not a branch containing raw source. Do not enable indexing before actual company data and live validation.
+- See QA_V13.md for scope, test results and remaining blockers.
 
 ## Run locally
 Use Node.js 22.12+ and npm on a networked computer. From this directory:
@@ -75,3 +82,9 @@ See the final section of QA.md for audit findings, fixes and limitations. The ho
 - Deployment: replace repository source, enable GitHub Actions under Settings > Pages, run the included Pages workflow, and inspect the published URL. This is a root-domain deployment; GitHub project-subpath hosting is not supported without base-path changes. Do not publish raw source as the finished site.
 - Keep preview/noindex until genuine business details, actual photos and lead delivery have been approved.
 - Existing legacy CSS is retained to avoid regressions. V12 adds a scoped design layer; complete CSS consolidation, custom local fonts, photorealistic 3D, exact production build and live audits remain pending.
+
+## V14 Desktop Masterpiece
+Desktop-only overrides in `src/desktop-masterpiece.css` start at 1100px. They retain the V13 mobile layout, add a native services disclosure, editorial widescreen hero, asymmetric service and portfolio compositions, and a more shaded desktop perspective preview. Existing tools and English-first root remain. See `QA_V14.md` for verified checks and limitations. V13 and older QA reports are historical, not evidence of new production certification.
+
+### V14.1 responsive repair
+See `QA_V14_1.md`. Footer uses categorized desktop columns and native mobile disclosures. Material comparison becomes cards at widths up to 900px; careers is hidden in discovery and excluded from indexing when disabled, while its existing URL remains valid. Redeploy the production `dist` via the existing GitHub Pages workflow.
