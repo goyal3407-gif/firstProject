@@ -1,13 +1,13 @@
+import {ResponsivePhoto} from './images.jsx';
 import {link} from './routes.js';
-import {BASE} from './routes.js';
 import React from 'react';
 import {texts,services} from './content';
-export const conceptAssets={ceilings:BASE+'assets/hero-concept.webp',gypsum:BASE+'assets/partition-concept.webp',painting:BASE+'assets/finish-concept.webp'};
-export const fallbackAssets={ceilings:BASE+'assets/ceiling.svg',gypsum:BASE+'assets/partition.svg',painting:BASE+'assets/finish.svg'};
+export const conceptAssets={ceilings:'/assets/hero-concept.webp',gypsum:'/assets/partition-concept.webp',painting:'/assets/finish-concept.webp'};
+export const fallbackAssets={ceilings:'/assets/ceiling.svg',gypsum:'/assets/partition.svg',painting:'/assets/finish.svg'};
 export const localized=(lang,en,ar)=>lang==='ar'?ar:en;
 export function ConceptImage({category='ceilings',className='',lang,alt='',loading='lazy'}){
  const caption=localized(lang,'AI-generated architectural concept · not an actual client project','تصور معماري مولد بالذكاء الاصطناعي · ليس مشروعاً فعلياً لعميل');
- return <figure className={'concept-photo '+className}><img loading={loading} src={conceptAssets[category]} alt={alt||caption} onError={e=>{if(!e.currentTarget.src.endsWith('.svg'))e.currentTarget.src=fallbackAssets[category]}}/><figcaption>{caption}</figcaption></figure>;
+ return <figure className={'concept-photo '+className}><ResponsivePhoto category={category} alt={alt||caption} loading={loading} priority={loading==='eager'}/><figcaption>{caption}</figcaption></figure>;
 }
 export function Breadcrumb({lang,section}){return <div className="crumb-light"><a href={link(lang,"index.html")}>{localized(lang,'Home','الرئيسية')}</a><span aria-hidden="true"> / </span><span>{section}</span></div>}
 export function ServicesMasthead({lang}){const t=texts[lang];return <section className="services-masthead"><div className="wrap services-intro"><div><Breadcrumb lang={lang} section={t.services}/><p className="eyebrow">{localized(lang,'TRADE EXPERTISE','خبرات متخصصة')}</p><h1>{localized(lang,'The details make the space.','التفاصيل تصنع المساحة.')}</h1></div><div className="services-intro-note"><p>{localized(lang,'Three specialist trades, one clear finishing brief. Explore the right solution for your villa, office or commercial interior.','ثلاث خدمات متخصصة ونطاق تشطيبات واضح. استكشف الحل المناسب لمنزلك أو مكتبك أو مساحتك التجارية.')}</p><a className="btn dark" href={link(lang,"contact.html#quote")}>{t.quote}</a></div></div></section>}

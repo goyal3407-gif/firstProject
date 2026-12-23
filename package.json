@@ -1,15 +1,16 @@
 {
   "name": "uae-interior-works",
   "private": true,
-  "version": "8.0.0",
+  "version": "10.0.0",
   "type": "module",
   "scripts": {
     "dev": "npm run prepare:pages && vite",
-    "build": "npm run prepare:pages && vite build && vite build --config vite.ssr.config.js && node scripts/prerender.mjs && node scripts/verify.mjs && node scripts/pwa.mjs",
+    "build": "npm run prepare:pages && vite build && vite build --config vite.ssr.config.js && node scripts/prerender.mjs && node scripts/verify.mjs && node scripts/pwa.mjs && node scripts/performance-budget.mjs",
     "preview": "vite preview",
     "test": "node --test",
     "prepare:pages": "node scripts/generate.mjs",
-    "seo:check": "node scripts/verify.mjs"
+    "seo:check": "node scripts/verify.mjs",
+    "perf:check": "node scripts/performance-budget.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",

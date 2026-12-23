@@ -1,16 +1,21 @@
 import React from 'react';
-import {createRoot} from 'react-dom/client';
-import App from './App';
+import {createRoot,hydrateRoot} from 'react-dom/client';
+import PageShell from './PageShell.jsx';
 import {parsePath} from './routes.js';
-import './tailwind.css';
+import {activatePerformance} from './performance.js';
 import '../styles.css';
 import './premium.css';
 import './signature.css';
 import './elite.css';
 import './ultra.css';
 import './commercial.css';
+import './luxury.css';
+import './bespoke.css';
 import {COMPANY} from './config.js';
-const root=document.getElementById('root');
-const route=parsePath(location.pathname);
-createRoot(root).render(<App {...route}/>);
-if(COMPANY.pwa && import.meta.env.PROD && 'serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register(import.meta.env.BASE_URL+'sw.js').catch(()=>{}));
+export function mount(Component){const root=document.getElementById('root'),route=parsePath(location.pathname),view=<PageShell Component={Component} {...route}/>;
+ // Query-based forms and date-specific content can differ from build-time HTML.
+ // Hydrate matching static markup; query-driven pages are mounted afresh.
+ if(root.hasChildNodes()&&!location.search&&!['visit','careers'].includes(route.page))hydrateRoot(root,view);else createRoot(root).render(view);
+ activatePerformance();
+ if(COMPANY.pwa && import.meta.env.PROD && 'serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+}

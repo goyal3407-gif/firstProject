@@ -1,0 +1,6 @@
+import React from 'react';
+import {pathFor,locations} from './routes.js';
+import {guides,solutions} from './editorial.js';
+const tx=(lang,en,ar)=>lang==='ar'?ar:en;
+const cards=(list,lang)=><div className="elite-cards">{list.map((a,i)=><a className="elite-card" key={a.id} href={pathFor(lang,a.id)}><span className="eyebrow">{String(i+1).padStart(2,'0')} / {tx(lang,a.kind==='guide'?'GUIDE':'PROJECT','دليل المشروع')}</span><h3>{a[lang].title}</h3><p>{a[lang].description}</p><span className="elite-arrow" aria-hidden="true">↗</span></a>)}</div>;
+export function Discover({lang,service}){const list=service?guides.filter(x=>x.service===service).slice(0,3):solutions;return <section className="section wrap elite-discover"><div className="section-head"><div><p className="eyebrow">{tx(lang,'THE PROJECT JOURNAL','دليل المشروع')}</p><h2>{tx(lang,service?'Plan with confidence.':'Designed around your space.','خطط بثقة.')}</h2></div><a className="service-text-link" href={pathFor(lang,service?'guides':'solutions')}>{tx(lang,'Explore all ↗','استكشف الكل')}</a></div>{cards(list,lang)}{!service&&locations.length>0&&<><h2>{tx(lang,'Service areas','مناطق الخدمة')}</h2>{cards(locations,lang)}</>}</section>}

@@ -1,9 +1,8 @@
-/ /en/ 301
-/about.html /en/about/ 301
-/services.html /en/services/ 301
-/projects.html /en/projects/ 301
-/contact.html /en/contact/ 301
-/support.html /en/support/ 301
-/gypsum.html /en/services/gypsum/ 301
-/ceilings.html /en/services/false-ceilings/ 301
-/painting.html /en/services/painting/ 301
+/about.html /firstProject/en/about/ 301
+/services.html /firstProject/en/services/ 301
+/projects.html /firstProject/en/projects/ 301
+/contact.html /firstProject/en/contact/ 301
+/support.html /firstProject/en/support/ 301
+/gypsum.html /firstProject/en/services/gypsum/ 301
+/ceilings.html /firstProject/en/services/false-ceilings/ 301
+/painting.html /firstProject/en/services/painting/ 301

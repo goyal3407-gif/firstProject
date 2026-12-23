@@ -26,7 +26,7 @@ export const locations=(C.locations||[]).map(x=>({id:'area-'+x.slug,slug:x.slug,
 export const articles=[...guides,...solutions,...locations];
 export const routes=[...core.map(([id,slug,title,description,at,ad])=>({id,slug,kind:'core',en:{title,description},ar:{title:at,description:ad}})),...articles.map(a=>({...a,slug:(a.kind==='guide'?'guides/':a.kind==='solution'?'solutions/':'areas/')+a.slug}))];
 export const routeById=id=>routes.find(r=>r.id===id);
-const rawBase=(typeof import.meta!=='undefined'&&import.meta.env&&import.meta.env.BASE_URL)||(typeof process!=='undefined'&&process.env&&process.env.BASE_PATH)||'/';
+const rawBase=(typeof process!=='undefined'&&process.env&&process.env.BASE_PATH)||(typeof import.meta!=='undefined'&&import.meta.env&&import.meta.env.BASE_URL)||'/';
 export const BASE=rawBase.endsWith('/')?rawBase:rawBase+'/';
 export function pathFor(lang,id){const r=routeById(id);return BASE+(lang==='ar'?'ar':'en')+'/'+(r?.slug?r.slug+'/':'');}
 export function link(lang,old){const m=/^([a-z]+)\.html(.*)$/.exec(old);return m?pathFor(lang,m[1])+m[2]:old;}
