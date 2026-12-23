@@ -1,4 +1,5 @@
 import {link,pathFor} from './routes.js';
+import {BASE} from './routes.js';
 import React,{useState,useRef} from 'react';
 import {COMPANY as C} from './config';
 import {texts,services,examples,steps,about} from './content';
@@ -14,7 +15,7 @@ export function Header({lang,setLang,page}){
  const t=texts[lang],[open,setOpen]=useState(false);
  const links=[['index',lang==='ar'?'الرئيسية':'Home'],['services',t.services],['projects',t.projects],['tools',lang==='ar'?'الأدوات':'Studio'],['about',t.about],['guides',lang==='ar'?'الأدلة':'Guides'],['contact',lang==='ar'?'تواصل معنا':'Contact'],['support',lang==='ar'?'الدعم':'Support']];
  return <><a className="skip" href="#main">{t.skip}</a>{!LIVE&&<div className="preview" id="preview"><span className="dot"/><span>{t.preview}</span></div>}
- <header className="header"><div className="wrap nav"><a className="brand" href={link(lang,"index.html")} aria-current={page==='index'?'page':undefined}><img id="brand-logo" src={C.logo||"/assets/mark.svg"} alt=""/><span id="brand-name">{brandName(lang)}</span></a>
+ <header className="header"><div className="wrap nav"><a className="brand" href={link(lang,"index.html")} aria-current={page==='index'?'page':undefined}><img id="brand-logo" src={C.logo||BASE+'assets/mark.svg'} alt=""/><span id="brand-name">{brandName(lang)}</span></a>
  <button type="button" id="menu" className="menu" aria-controls="navigation" aria-expanded={open} onClick={()=>setOpen(x=>!x)}>{t.menu}</button>
  <nav id="navigation" aria-label={lang==='ar'?'القائمة الرئيسية':'Main navigation'} className={open?'open':''} onKeyDown={e=>{if(e.key==='Escape'){setOpen(false);document.getElementById('menu')?.focus()}}}>{links.slice(1).map(([key,label])=><a key={key} href={link(lang,key+'.html')} aria-current={page===key?'page':undefined}>{label}</a>)}</nav>
  <div className="nav-actions"><a className="ultra-search-button" href={pathFor(lang,"search")} aria-label={lang==='ar'?'بحث':'Search website'}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></a><a className="language" id="language" href={pathFor(lang==='en'?'ar':'en',page)} hrefLang={lang==='en'?'ar':'en'} aria-label={lang==='en'?'Switch to Arabic':'التبديل إلى الإنجليزية'}>{lang==='en'?'العربية':'English'}</a><a className="btn btn-small" href={link(lang,"contact.html#quote")}>{t.quote}</a></div></div></header></>;

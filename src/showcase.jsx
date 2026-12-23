@@ -1,8 +1,9 @@
 import {link} from './routes.js';
+import {BASE} from './routes.js';
 import React from 'react';
 import {texts,services} from './content';
-export const conceptAssets={ceilings:'/assets/hero-concept.webp',gypsum:'/assets/partition-concept.webp',painting:'/assets/finish-concept.webp'};
-export const fallbackAssets={ceilings:'/assets/ceiling.svg',gypsum:'/assets/partition.svg',painting:'/assets/finish.svg'};
+export const conceptAssets={ceilings:BASE+'assets/hero-concept.webp',gypsum:BASE+'assets/partition-concept.webp',painting:BASE+'assets/finish-concept.webp'};
+export const fallbackAssets={ceilings:BASE+'assets/ceiling.svg',gypsum:BASE+'assets/partition.svg',painting:BASE+'assets/finish.svg'};
 export const localized=(lang,en,ar)=>lang==='ar'?ar:en;
 export function ConceptImage({category='ceilings',className='',lang,alt='',loading='lazy'}){
  const caption=localized(lang,'AI-generated architectural concept · not an actual client project','تصور معماري مولد بالذكاء الاصطناعي · ليس مشروعاً فعلياً لعميل');

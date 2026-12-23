@@ -13,4 +13,4 @@ import {COMPANY} from './config.js';
 const root=document.getElementById('root');
 const route=parsePath(location.pathname);
 createRoot(root).render(<App {...route}/>);
-if(COMPANY.pwa && import.meta.env.PROD && 'serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+if(COMPANY.pwa && import.meta.env.PROD && 'serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register(import.meta.env.BASE_URL+'sw.js').catch(()=>{}));
