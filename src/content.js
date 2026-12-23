@@ -7,9 +7,9 @@ const services=[
 {id:"ceilings",en:["False ceilings","Suspended ceilings, coves and decorative ceiling details for residential and commercial interiors."],ar:["الأسقف المستعارة","أسقف معلقة وتجاويف إضاءة وتفاصيل زخرفية للمساحات السكنية والتجارية."]},
 {id:"painting",en:["Painting & finishing","Wall preparation, interior paint and carefully detailed finishing."],ar:["الدهانات والتشطيبات","تجهيز الأسطح والدهانات الداخلية والتشطيبات الدقيقة."]}];
 const examples=[
-{category:"ceilings",title:"Layered ceiling concept",titleAr:"تصور لسقف متعدد المستويات",image:"assets/ceiling.svg",description:"",descriptionAr:""},
-{category:"gypsum",title:"Partition concept",titleAr:"تصور للقواطع",image:"assets/partition.svg",description:"",descriptionAr:""},
-{category:"painting",title:"Surface finish concept",titleAr:"تصور لتشطيب الأسطح",image:"assets/finish.svg",description:"",descriptionAr:""}];
+{category:"ceilings",title:"Layered ceiling concept",titleAr:"تصور لسقف متعدد المستويات",image:"/assets/ceiling.svg",description:"",descriptionAr:""},
+{category:"gypsum",title:"Partition concept",titleAr:"تصور للقواطع",image:"/assets/partition.svg",description:"",descriptionAr:""},
+{category:"painting",title:"Surface finish concept",titleAr:"تصور لتشطيب الأسطح",image:"/assets/finish.svg",description:"",descriptionAr:""}];
 const steps={en:[["Discuss","Understand the space, scope and priorities."],["Assess","Review dimensions, access and requirements."],["Quote","Agree the work, timeline and pricing."],["Deliver","Coordinate execution and review the finish."]],ar:[["المناقشة","فهم المساحة ونطاق العمل والأولويات."],["التقييم","مراجعة الأبعاد والوصول والمتطلبات."],["عرض السعر","الاتفاق على العمل والجدول الزمني والتكلفة."],["التنفيذ","تنسيق التنفيذ ومراجعة التشطيبات."]]};
 const about={en:["Discuss a defined scope before work begins","Choose finishes appropriate to the project","Review details and handover requirements"],ar:["مناقشة نطاق العمل قبل البدء","اختيار التشطيبات المناسبة للمشروع","مراجعة التفاصيل ومتطلبات التسليم"]};
 

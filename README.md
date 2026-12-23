@@ -1,37 +1,51 @@
-# Interior Works — Signature V5
-Nine-page React + Vite static contractor site, based on the supplied V4 source. No login, database, custom API or application server. Node is needed only for local development/build.
+# UAE Contractor V7 — Ultra Signature Edition
 
-## Run on your PC
-1. Install Node.js 22.12+ (or 20.19+).
-2. Open the extracted folder in VS Code and run `npm ci`.
-3. `npm run dev` and open the local URL printed in the terminal.
-4. `npm test` runs source/config and delivery tests.
-5. `npm run build` produces `dist/`; `npm run preview` checks that build. Upload **all** files in `dist/` to static hosting, e.g. Cloudflare Pages. Build command `npm run build`, output directory `dist`.
+Static React/Vite bilingual contractor website. Based on V6, with a larger architectural layout and a build-time HTML SEO engine, 54 language-specific routes (27 English + 27 Arabic), editorial design, original planning content and improved quotation UX. No authentication, owned backend, database, admin panel or runtime Node server. Node is needed only for local development/build.
 
-## What changed
-- New Signature editorial visual layer, asymmetric image cards, dark architectural hero, responsive navigation and mobile contact bar.
-- Nine separate page compositions retained; bilingual English/Arabic with RTL.
-- Interactive SVG paint palette/finish, ceiling design/light controls, gypsum assembly explorer and three surface-area calculators. These are illustrations, not 3D photorealistic simulations, technical specifications or price estimates.
-- Project filtering and native accessible gallery dialog; original V4 concept images are retained and labelled, never represented as completed projects.
-- Multi-service four-step quotation form, validated complaint form, message review, copy, print/Save PDF, WhatsApp and mailto fallback, optional automatic email through EmailJS.
-- No personal data persisted by this application. Language preference is stored locally.
-- Static hosting security header configuration in `public/_headers` (Cloudflare Pages and compatible hosts); verify deployed response headers. Noindex remains on every preview page. Noindex is not access control.
+## Run locally
+Use Node.js 22.12+ and npm on a networked computer. From this directory:
 
-## Activate real company delivery
-Edit `src/config.js`: company legal name, verified phone, WhatsApp number (international digits without +), email, supportEmail, actual service areas, and approved photos. Set `liveMode: true` only after testing.
+```sh
+npm ci
+npm test
+npm run dev
+```
+Open the URL printed by Vite, then choose English or Arabic. The root language selector is a plain fallback; Cloudflare Pages redirects `/` to `/en/` in production.
 
-### EmailJS (external service, not your own backend)
-1. Visit https://www.emailjs.com/ and connect the company's email service.
-2. Create separate quote and support templates with FIXED company recipients in the dashboard. Use `{{message}}` as escaped/plain message body; do not allow a browser-supplied recipient, sender or raw HTML.
-3. Set `emailjs.serviceId`, `publicKey`, `quoteTemplateId` and `supportTemplateId` in `src/config.js`. Never include private keys, SMTP passwords or account credentials in frontend source.
-4. Enable provider origin allowlisting and abuse/rate protections; if CAPTCHA is mandatory, integrate the provider-supported CAPTCHA flow before launch (not included in this version). Adjust CSP for required CAPTCHA origins only after review.
-5. Customer reviews the message and presses Send email; provider acceptance is shown, not a guarantee of inbox delivery. WhatsApp opens with a populated message and customer presses Send. For drawings/photos, attach manually in WhatsApp or the mail app. No automatic WhatsApp sending or ticket database.
-6. Test both templates against real inboxes, including provider failure handling. No actual email has been sent in the default preview.
+## Build and deploy
 
-EmailJS REST reference: https://www.emailjs.com/docs/rest-api/send/
+```sh
+npm run build
+npm run seo:check
+npm run preview
+```
+The build generates HTML route entries from the registry, bundles assets with Vite, creates a temporary SSR module, and renders React into each HTML document **at build time**. The static `dist/` folder alone is deployed. The client mounts the interactive React UI when JavaScript is available; the generated main content and hyperlinks are present without JavaScript. No server process is used in production. Do not publish the source directory or `.ssr/`. Use a static host that serves directory index files and a real HTTP 404; on Cloudflare Pages select build command `npm run build`, output `dist`, Node 22. The included `_headers` and `_redirects` are Cloudflare Pages conventions; for other hosts replicate them in their supported format. Do not add a blanket SPA rewrite to index.html. Serve at the domain root, not a path subdirectory.
 
-## Launch checklist
-Replace generic branding and concept photos with verified details. Publish an owner-approved privacy notice explaining external providers and handling/retention. Review UAE business/privacy requirements. Confirm permissions, accessible keyboard and mobile operation. Configure SEO titles, canonical domain, sitemap and indexing after approval; remove the current noindex meta tags only for public launch. Add actual business contact links, verified certifications and accurate service locations. No fake testimonials or project claims. Do not deploy a public preview if it must be private; use hosting access controls separately if desired.
+## Release gate: real company details first
+`src/config.js` is the central source of truth. Current defaults are preview-only: liveMode=false, seoLaunch=false. Set real owner-approved company name/nameAr, site origin (HTTPS, no subpath), verified telephone/email/WhatsApp, service areas, logo, project photos and descriptions. Configure both quote and support channels. Review every English/Arabic guide and privacy page with the owner, remove preview-only imagery if real work is supplied, and ensure asset permissions. The concept images are retained from V5 and visibly labelled, not client projects. Replace `public/assets/social-card.png` with a branded sharing image if desired. Set `liveMode=true` to enable approved contact paths. Only set `seoLaunch=true` once all content, privacy, domain and contact information are approved. Invalid launch configuration fails the build. Preview pages use noindex,nofollow; preview sitemap has no indexable URLs. noindex is not privacy/access control. Do not put sensitive information on a preview site.
 
-## Validation limitations
-The exact npm production build and dependency security audit could not run in the creation environment (registry DNS unavailable). Source syntax and 9 automated tests passed. Email/WhatsApp production delivery requires real details and provider setup. See QA.md for test notes.
+## SEO engine
+- 25 distinct page types in English and Arabic: 9 original pages, 10 planning guides, 3 industry/property solutions, guide index, solutions index, privacy page. Add only actually delivered services.
+- Clean directory routes (`/en/services/gypsum/`, `/ar/services/gypsum/`) and crawlable language switches; RTL documents, unique titles and descriptions.
+- In launch mode: self-canonical URLs, reciprocal en/ar/x-default alternates, XML sitemap with language alternates, robots.txt, Open Graph and social preview, Organization or HomeAndConstructionBusiness (only if address data supplied), WebSite, WebPage/Article, Service and BreadcrumbList JSON-LD. No fake review/rating data. No fabricated city pages.
+- Optional locations: add entries to `COMPANY.locations`: `slug`, `name`, `nameAr`, `description`, `descriptionAr`, `details`, `detailsAr`. Each details array must contain at least two original [heading, paragraph] pairs. Add only genuinely served cities and useful local content. Update serviceAreas to match. No automatically duplicated location landing pages.
+- Existing `.html` route redirects via static hosting; a 404 page; a build-time verifier checks each rendered page for H1, language, robots, unique title, link targets, and sitemap entries. No search ranking or Lighthouse score guarantee.
+- Search Console: verify real domain, submit `https://your-domain/sitemap.xml`, inspect priority URLs, run PageSpeed Insights and Rich Results Test after deployment. Set up a genuine Google Business Profile if eligible. Analytics intentionally not embedded; configure approved analytics only after consent/privacy review and update CSP. No tracking by default.
+- Read Google Search Central: https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics and https://developers.google.com/search/docs/appearance/structured-data/local-business.
+
+## Quote / support
+Quick enquiry or 4-step detailed brief, multi-service selection, email field, validation, privacy link, request preview, print/Save PDF, copy and configured send options. The price is not calculated automatically. EmailJS requires account/service ID, public key, quote and support template IDs, fixed recipient configured at provider, allowed website origin, provider abuse controls and quota. Do not put private keys or dynamic recipient routing in client code. Clicking Send email makes the external provider request; accepted response is not guaranteed inbox receipt. WhatsApp opens an encoded prefilled message; customer must press Send. Email draft is an optional fallback. No real send occurs in preview. No complaint tracking database or automatic customer account. Frontend validation alone cannot stop abuse; configure provider-side restrictions before launch. No files or customer PII are persisted locally by this website.
+
+## Visual experience
+V5 dark architectural homepage, separate service layouts, image concepts and gallery, paint swatches, ceiling lighting controls, gypsum assembly diagrams and area calculators retained. V6 introduces editorial guide hero/cards, in-page contents, related reading, search, property solution cards, mobile layout improvements and reduced motion. Studios are SVG illustrations, not photorealistic 3D. Guide translations need native-language/industry review before publishing. No invented certifications, price claims or client reviews.
+
+## Verification and limitations
+See QA.md. Run npm audit and production browser tests after installing dependencies. This environment could not resolve npm registry, so React 19/Vite exact production build was not executed. Temporary React 18.2 Chromium harness verified components; do not deploy the harness. No live domain, provider credentials or genuine company photos supplied. Security headers apply on compatible hosts, not automatically on every server. No full penetration test or accessibility certification.
+
+## V7 upgrades
+- Wider content canvas (up to 1680px), viewport-scale homepage hero, larger editorial type, and five new homepage sections covering the approach, property types, planning studio, work process and FAQs.
+- `/en/tools/` and `/ar/tools/`: local photo colour overlay, user-entered AED material/labour estimate, schematic partition planner and material comparison. JPEG/PNG/WebP files up to 8 MB are decoded locally, never sent to a server. The overlay is manual, not AI segmentation or a calibrated paint preview.
+- `/en/search/` and `/ar/search/`: bilingual full-text matching over site route titles, descriptions and guide content. Search pages intentionally remain noindex and are omitted from the launch sitemap.
+- Branded quotation request print view (browser Save as PDF), not an official price quotation.
+- Existing SEO launch guards, email/WhatsApp workflow and all V6 guides retained. No self-hosted runtime backend, database or authentication.
+- This release does not include a photorealistic 3D engine, generative AI assistant, installable/offline PWA or automatic final pricing. Existing concept assets are illustrative and reused.

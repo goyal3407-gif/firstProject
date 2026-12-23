@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {costEstimate,floorEstimate,searchRoutes} from '../src/ultra-utils.js';import {routes,pathFor} from '../src/routes.js';
+test('budget estimate uses user rates and allowance only on materials',()=>{assert.deepEqual(costEstimate(24,20,10,10),{area:24,material:528,labour:240,total:768});assert.equal(costEstimate(-1,20,10).total,0)});
+test('partition areas sum to total',()=>{assert.deepEqual(floorEstimate(8,5,25),{total:40,first:10,second:30,partition:5});assert.equal(floorEstimate(0,5,50).total,0)});
+test('global search finds bilingual content and handles no match',()=>{assert.ok(searchRoutes(routes,'en','paint').some(x=>x.id==='painting'));assert.ok(searchRoutes(routes,'ar','الدهان').some(x=>x.id==='painting'));assert.equal(searchRoutes(routes,'en','abcdef-no-such-word').length,0);assert.equal(pathFor('en','tools'),'/en/tools/')});

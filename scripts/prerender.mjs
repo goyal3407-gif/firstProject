@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {routes,languages} from '../src/routes.js';import {output} from './seo.mjs';import {render} from '../.ssr/entry-server.js';
+for(const r of routes)for(const l of languages){const p='dist/'+output(l,r),html=fs.readFileSync(p,'utf8'),markup=render(l,r.id);if(!html.includes('<div id="root"></div>'))throw Error('Mount slot missing: '+p);fs.writeFileSync(p,html.replace('<div id="root"></div>',()=>`<div id="root">${markup}</div>`));}console.log('Pre-rendered '+routes.length*languages.length+' pages into static HTML.');

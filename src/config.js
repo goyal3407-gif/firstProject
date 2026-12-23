@@ -2,6 +2,13 @@
 // Leave liveMode false until the release checklist is complete.
 export const COMPANY = {
   liveMode: false,
+  seoLaunch: false, // enable only after real company details and content approval
+  streetAddress: "",
+  addressLocality: "",
+  addressRegion: "",
+  analyticsId: "", // optional, not automatically loaded; see README
+  locations: [], // {slug, name, nameAr, description, descriptionAr, details, detailsAr} verified only
+
   name: "",
   nameAr: "",
   logo: "",

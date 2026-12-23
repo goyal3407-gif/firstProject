@@ -1,14 +1,13 @@
-# V5 QA report
+# V7 quality report
 
-## Verified in creation environment
-- `npm test`: 9/9 passed (configuration/routes, bilingual coverage, input validation, area calculation, WhatsApp URL encoding, preview delivery refusal, mocked EmailJS success/failure and fixed template parameters).
-- All nine JavaScript/JSX modules syntax-transpiled using the installed TypeScript compiler, with zero syntax diagnostics.
-- Chromium component smoke test using locally available React 18.2 from JupyterLab: all nine page components mounted, no JS exceptions captured. Multi-service selection (2 selected), wizard advance to step 2 and paint swatch selection verified. This was a temporary in-memory component harness, not a React 19 production build. External assets and full CSS layout were not covered by this harness.
-- Original V4 concept imagery retained; no false project/customer claims inserted.
+## Verified
+- 15 automated Node tests passed, including the original 12 and the new budget, partition area and bilingual search logic.
+- 54 bilingual source route entries generated. Preview indexing remains disabled; synthetic launch metadata/sitemap/schema tests passed, excluding search routes from the launch sitemap.
+- Chromium component harness (React 18.2, project CSS without the exact Vite/Tailwind build) mounted all 54 routes at 1366px and 393px: one H1 per route, zero observed JS errors, broken internal route links or horizontal document overflow.
+- Quick enquiry, guide search, paint swatch, local photo file selection, colour overlay, AED estimate and global search browser interactions passed.
+- Desktop homepage screenshot at 1440px had document height 8140px in the harness. Additional desktop/mobile screenshots produced. Images in the harness may fall back to supplied SVG assets.
 
-## Blockers / release gates
-- npm registry DNS inaccessible; `npm ci` failed. Exact React 19/Vite/Tailwind build and dependency vulnerability scan not verified. Run `npm ci`, `npm run build`, `npm audit` and browser tests on a networked PC before deploying.
-- Company information, email service identifiers and real destination details absent, so liveMode remains false. No real email/WhatsApp message sent.
-- Security headers provided for compatible static hosts; verify after deployment. Provider-side rate limits, origin restrictions and any CAPTCHA setup must be configured before public launch.
-- Not a full penetration test, visual regression test, Lighthouse audit or accessibility certification. No actual 3D rendering or AI assistant, no automatic WhatsApp, no ticket tracking. Print-to-PDF depends on browser print support.
-- Replace concept assets with owner-approved actual project photos; supply privacy and business information. The demo remains noindex, which is not access protection.
+## Remaining release gates
+- Exact React 19/Vite production build, SSR prerender and npm dependency audit not verified; npm packages unavailable in the working environment. Run npm ci, npm test, npm run build, npm audit on a connected computer; run Lighthouse/axe and test final hosting.
+- Configure owner-approved business details, domain, photographs, email/WhatsApp destinations and EmailJS provider settings. Verify actual delivery, abuse limits, privacy text, Arabic language quality, deployed headers/redirects, 404 status and search indexing before release. No messages sent during testing.
+- No measured Lighthouse score, real ranking or full penetration test. Existing SVG studios and local photo overlay are not photorealistic 3D; no PWA/offline mode or generative AI assistant added. No self-hosted runtime backend, database or authentication.
