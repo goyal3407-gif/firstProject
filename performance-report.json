@@ -9,528 +9,528 @@
   "rows": [
     {
       "path": "/en/design-studio/",
-      "jsGzip": 94074,
-      "cssGzip": 18704,
+      "jsGzip": 100335,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/design-studio/",
-      "jsGzip": 94074,
-      "cssGzip": 18704,
+      "jsGzip": 100335,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/catalogue/",
-      "jsGzip": 89908,
-      "cssGzip": 18704,
+      "jsGzip": 90443,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/catalogue/",
-      "jsGzip": 89908,
-      "cssGzip": 18704,
+      "jsGzip": 90443,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/site-inspection/",
-      "jsGzip": 93211,
-      "cssGzip": 18704,
+      "jsGzip": 93752,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/site-inspection/",
-      "jsGzip": 93211,
-      "cssGzip": 18704,
+      "jsGzip": 93752,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/project-assistant/",
-      "jsGzip": 90448,
-      "cssGzip": 18704,
+      "jsGzip": 90983,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/project-assistant/",
-      "jsGzip": 90448,
-      "cssGzip": 18704,
+      "jsGzip": 90983,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/careers/",
-      "jsGzip": 89598,
-      "cssGzip": 18704,
+      "jsGzip": 90204,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/careers/",
-      "jsGzip": 89598,
-      "cssGzip": 18704,
+      "jsGzip": 90204,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/terms/",
-      "jsGzip": 89953,
-      "cssGzip": 18704,
+      "jsGzip": 90488,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/terms/",
-      "jsGzip": 89953,
-      "cssGzip": 18704,
+      "jsGzip": 90488,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/",
-      "jsGzip": 97049,
-      "cssGzip": 18704,
+      "jsGzip": 97777,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/",
-      "jsGzip": 97049,
-      "cssGzip": 18704,
+      "jsGzip": 97777,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/services/",
-      "jsGzip": 89873,
-      "cssGzip": 18704,
+      "jsGzip": 90405,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/services/",
-      "jsGzip": 89873,
-      "cssGzip": 18704,
+      "jsGzip": 90405,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/services/gypsum/",
-      "jsGzip": 92739,
-      "cssGzip": 18704,
+      "jsGzip": 93261,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/services/gypsum/",
-      "jsGzip": 92739,
-      "cssGzip": 18704,
+      "jsGzip": 93261,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/services/false-ceilings/",
-      "jsGzip": 92802,
-      "cssGzip": 18704,
+      "jsGzip": 93324,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/services/false-ceilings/",
-      "jsGzip": 92802,
-      "cssGzip": 18704,
+      "jsGzip": 93324,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/services/painting/",
-      "jsGzip": 93414,
-      "cssGzip": 18704,
+      "jsGzip": 93937,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/services/painting/",
-      "jsGzip": 93414,
-      "cssGzip": 18704,
+      "jsGzip": 93937,
+      "cssGzip": 21488,
       "jsFiles": 5,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/projects/",
-      "jsGzip": 89447,
-      "cssGzip": 18704,
+      "jsGzip": 89981,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/projects/",
-      "jsGzip": 89447,
-      "cssGzip": 18704,
+      "jsGzip": 89981,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/about/",
-      "jsGzip": 89841,
-      "cssGzip": 18704,
+      "jsGzip": 90374,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/about/",
-      "jsGzip": 89841,
-      "cssGzip": 18704,
+      "jsGzip": 90374,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/contact/",
-      "jsGzip": 95382,
-      "cssGzip": 18704,
+      "jsGzip": 95919,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/contact/",
-      "jsGzip": 95382,
-      "cssGzip": 18704,
+      "jsGzip": 95919,
+      "cssGzip": 21488,
       "jsFiles": 4,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/support/",
-      "jsGzip": 92657,
-      "cssGzip": 18704,
+      "jsGzip": 93190,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/support/",
-      "jsGzip": 92657,
-      "cssGzip": 18704,
+      "jsGzip": 93190,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/",
-      "jsGzip": 89569,
-      "cssGzip": 18704,
+      "jsGzip": 90102,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/",
-      "jsGzip": 89569,
-      "cssGzip": 18704,
+      "jsGzip": 90102,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/solutions/",
-      "jsGzip": 89569,
-      "cssGzip": 18704,
+      "jsGzip": 90102,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/solutions/",
-      "jsGzip": 89569,
-      "cssGzip": 18704,
+      "jsGzip": 90102,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/tools/",
-      "jsGzip": 93539,
-      "cssGzip": 18704,
+      "jsGzip": 94146,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/tools/",
-      "jsGzip": 93539,
-      "cssGzip": 18704,
+      "jsGzip": 94146,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/search/",
-      "jsGzip": 89899,
-      "cssGzip": 18704,
+      "jsGzip": 90468,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/search/",
-      "jsGzip": 89899,
-      "cssGzip": 18704,
+      "jsGzip": 90468,
+      "cssGzip": 21488,
       "jsFiles": 3,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/privacy/",
-      "jsGzip": 89985,
-      "cssGzip": 18704,
+      "jsGzip": 90769,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/privacy/",
-      "jsGzip": 89985,
-      "cssGzip": 18704,
+      "jsGzip": 90769,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/gypsum-vs-cement-board/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/gypsum-vs-cement-board/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/false-ceiling-planning/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/false-ceiling-planning/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/paint-area-calculation/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/paint-area-calculation/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/moisture-resistant-gypsum/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/moisture-resistant-gypsum/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/office-partition-guide/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/office-partition-guide/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/renovation-checklist/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/renovation-checklist/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/paint-finish-comparison/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/paint-finish-comparison/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/ceiling-lighting-guide/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/ceiling-lighting-guide/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/quotation-cost-factors/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/quotation-cost-factors/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/guides/contractor-selection/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/guides/contractor-selection/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/solutions/villas/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/solutions/villas/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/solutions/offices/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/solutions/offices/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/en/solutions/commercial/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
     },
     {
       "path": "/ar/solutions/commercial/",
-      "jsGzip": 89860,
-      "cssGzip": 18704,
+      "jsGzip": 90393,
+      "cssGzip": 21488,
       "jsFiles": 2,
       "cssFiles": 1,
       "warnings": []
