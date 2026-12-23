@@ -64,3 +64,6 @@ See QA.md. Run npm audit and production browser tests after installing dependenc
 
 ## V10 bespoke UI
 Full-bleed photographic hero, system serif display type, mobile overlay hero, editorial spacing, refined navigation, forms and gallery. No new font files or animation libraries. Language selection screen removed; navbar choice persists locally.
+
+## V11 cinematic architectural update
+See the final section of QA.md for audit findings, fixes and limitations. The home uses an editorial ivory/charcoal palette and interactive SVG ceiling illustration. Quick enquiry is now the default. GitHub Pages: set Settings → Pages → Source to GitHub Actions, commit the project contents at repository root on main, and verify the workflow completes and publishes dist. For an origin-root site only; repository subpath hosting needs adapted routing and asset URLs. Configure verified company details before enabling liveMode and SEO launch. Do not publish raw source files as production HTML.

@@ -1,0 +1,24 @@
+/* V10.1 — restrained radius scale; no extra runtime or animation. */
+:root{--radius-control:8px;--radius-field:10px;--radius-image:12px;--radius-panel:16px;--radius-overlay:20px}
+/* Keep immersive full-bleed backgrounds and editorial section edges square. */
+.home-page .hero,.home-page .hero-visual,.home-page .hero-visual img{border-radius:0}
+.btn,.nav .btn-small,.choice,.filters button,.master-options button,.layer-button,.swatch-option,.quote-mode button,.v9-image-index,.nav .menu,.ultra-search-button{border-radius:var(--radius-control)}
+:where(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),textarea,select){border-radius:var(--radius-field)}
+.wizard-shell input:not([type=checkbox]),.wizard-shell textarea,.wizard-shell select,.master-input-grid input,.master-input-grid select,.ultra-field input:not([type=range]):not([type=color]),.elite-search input{border-radius:var(--radius-field)}
+.concept-photo,.editorial-image,.detail-feature-photo,.about-feature-photo,.detail-image,.studio-render,.master-room,.master-compare,.ultra-photo,.project-card img{border-radius:var(--radius-image)}
+.concept-photo,.editorial-image,.studio-render,.master-room,.master-compare,.ultra-photo{overflow:hidden}
+.visual-service,.project-card,.service-card,.elite-card,.master-grid>a,.ultra-sector,.ultra-toolgrid>a,.step,.wizard-shell,.studio-controls,.area-panel,.master-controls,.master-request,.master-total,.master-answer,.master-question,.master-note,.ultra-tool-layout,.ultra-table,.result,.wizard-result,.quote-sidebar,.help-paths,.faq details{border-radius:var(--radius-panel)}
+.ultra-sector,.ultra-tool-layout,.ultra-table,.master-grid>a,.ultra-toolgrid>a{overflow:hidden}
+.ultra-toolgrid{gap:10px;padding:0;background:none;border:0}
+.ultra-sector .concept-photo,.ultra-tool-layout .ultra-photo{border-radius:0}
+.gallery-dialog{border-radius:var(--radius-overlay);overflow:auto}
+.floating{border-radius:var(--radius-panel)}
+@media(max-width:760px){
+ .nav nav.open{border-radius:0 0 var(--radius-panel) var(--radius-panel)}
+ .mobile-contact{inset-inline:8px;bottom:max(8px,env(safe-area-inset-bottom));padding:6px;border:1px solid #c8aa7855;border-radius:var(--radius-overlay);gap:4px;box-shadow:0 5px 22px #10151326}
+ .mobile-contact a{border-radius:var(--radius-field);padding-inline:5px}
+ .mobile-contact a:last-child{border-radius:12px}
+ .mobile-contact a:not(:last-child){border-inline-end:0}
+ .foot-bottom{padding-bottom:110px}
+}
+@media print{.wizard-shell,.master-request,.master-total{border-radius:0}}
