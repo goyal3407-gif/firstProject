@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validPhone,validText,estimateArea,emailReady,sendEmail,whatsappUrl} from '../src/delivery.js';
+import {COMPANY} from '../src/config.js';
+test('phone accepts plausible numbers and rejects punctuation-only input',()=>{for(const n of ['+971 50 123 4567','0501234567','(050) 123-4567'])assert.equal(validPhone(n),true);for(const n of ['------','++++++','       ','12','123456x','1234567890123456'])assert.equal(validPhone(n),false)});
+test('trimmed input validation',()=>{assert.equal(validText('   '),false);assert.equal(validText('   abc  ',10),false);assert.equal(validText('Valid complaint',10),true)});
+test('calculator handles dimensions and allowance',()=>{assert.equal(estimateArea(6,4,10),26.400000000000002);assert.equal(estimateArea(-6,4),0);assert.equal(estimateArea('',4),0)});
+test('WhatsApp links are encoded and invalid numbers rejected',()=>{assert.equal(whatsappUrl('123','hi'),null);assert.equal(whatsappUrl('971501234567','A&B\n#'),'https://wa.me/971501234567?text=A%26B%0A%23')});
+test('preview does not send email',async()=>{assert.equal(emailReady(false),false);await assert.rejects(sendEmail('test'),/not configured/)});
+test('configured email uses fixed template and public identifier; no dynamic recipient',async()=>{const before={...COMPANY,emailjs:{...COMPANY.emailjs}},old=globalThis.fetch;try{Object.assign(COMPANY,{liveMode:true,name:'Test',emailjs:{serviceId:'service',publicKey:'public',quoteTemplateId:'quote',supportTemplateId:'support'}});globalThis.fetch=async(url,options)=>{assert.equal(url,'https://api.emailjs.com/api/v1.0/email/send');assert.deepEqual(JSON.parse(options.body),{service_id:'service',template_id:'support',user_id:'public',template_params:{message:'test'}});return {ok:true}};await sendEmail('test',true);globalThis.fetch=async()=>({ok:false});await assert.rejects(sendEmail('test'),/rejected/)}finally{Object.assign(COMPANY,before);globalThis.fetch=old}});
