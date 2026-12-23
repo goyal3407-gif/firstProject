@@ -1,1 +1,5 @@
-(function(){var lang='en';try{if(localStorage.getItem('interior-language')==='ar')lang='ar'}catch(_){}var base=location.pathname.indexOf('/firstProject/')===0?'/firstProject/':'/';location.replace(base+lang+'/'+location.search+location.hash)})();
+(function () {
+  var lang = 'en';
+  try { if (localStorage.getItem('interior-language') === 'ar') lang = 'ar'; } catch (_) {}
+  location.replace('/' + lang + '/' + location.search + location.hash);
+})();
