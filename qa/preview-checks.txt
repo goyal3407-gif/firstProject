@@ -1,0 +1,6 @@
+Desktop {'heroLoaded': True, 'heroWidth': 736, 'heroHeight': 605, 'naturalWidth': 820, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '16px'}
+Mobile {'heroLoaded': True, 'heroWidth': 339, 'heroHeight': 273, 'naturalWidth': 366, 'overflow': False}
+radii {'button': '8px', 'photo': '12px', 'hero': '16px'}
+Arabic_Mobile {'heroLoaded': True, 'heroWidth': 339, 'heroHeight': 273, 'naturalWidth': 366, 'overflow': False}
+Navbar preference, equivalent route hrefs, menu interaction passed in harness []

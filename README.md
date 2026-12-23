@@ -1,4 +1,4 @@
-# UAE Contractor V10 — Bespoke Luxury Edition
+# UAE Contractor V12 — Architectural Digital Experience
 
 Static React/Vite bilingual contractor site with 66 language-specific routes (33 × EN/AR), a commercial toolkit, and a build-time HTML SEO engine. V9 separates client page entries, optimizes responsive imagery, and refines the luxury architectural design. No authentication, custom backend, database, or runtime Node server.
 
@@ -67,3 +67,11 @@ Full-bleed photographic hero, system serif display type, mobile overlay hero, ed
 
 ## V11 cinematic architectural update
 See the final section of QA.md for audit findings, fixes and limitations. The home uses an editorial ivory/charcoal palette and interactive SVG ceiling illustration. Quick enquiry is now the default. GitHub Pages: set Settings → Pages → Source to GitHub Actions, commit the project contents at repository root on main, and verify the workflow completes and publishes dist. For an origin-root site only; repository subpath hosting needs adapted routing and asset URLs. Configure verified company details before enabling liveMode and SEO launch. Do not publish raw source files as production HTML.
+
+## V12 changes and deployment
+- Root `/` renders the English home directly (no language selector or refresh). A previously saved Arabic preference may redirect to `/ar/`; switch language in the navigation. The production prerender step fills both `/` and `/en/`; `/en/` remains the canonical English URL when launch is enabled.
+- Five primary navigation items, service preselection in the quick enquiry, refined hero, architectural study with blueprint/finish and ambient brightness controls, material palette and owner-configured portfolio. All new visualizations are illustrative.
+- Existing 66 bilingual routes and advanced tools retained. The root is a convenience entry, not an additional indexed page.
+- Deployment: replace repository source, enable GitHub Actions under Settings > Pages, run the included Pages workflow, and inspect the published URL. This is a root-domain deployment; GitHub project-subpath hosting is not supported without base-path changes. Do not publish raw source as the finished site.
+- Keep preview/noindex until genuine business details, actual photos and lead delivery have been approved.
+- Existing legacy CSS is retained to avoid regressions. V12 adds a scoped design layer; complete CSS consolidation, custom local fonts, photorealistic 3D, exact production build and live audits remain pending.

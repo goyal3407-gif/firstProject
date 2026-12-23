@@ -1,8 +1,8 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
-const script=fs.readFileSync(new URL('../public/language-start-v101.js',import.meta.url),'utf8');
-function run(saved,blocked=false,search='',hash=''){let target;vm.runInNewContext(script,{localStorage:{getItem(k){assert.equal(k,'interior-language');if(blocked)throw Error('blocked');return saved}},location:{pathname:'/',search,hash,replace(v){target=v}}});return target}
-test('first visit enters English without language selector',()=>assert.equal(run(null),'/en/'));
-test('explicit Arabic preference restored',()=>assert.equal(run('ar'),'/ar/'));
-test('English preference, unexpected values and blocked storage safely default',()=>{for(const x of ['en','https://bad.example','',null])assert.equal(run(x),'/en/');assert.equal(run('ar',true),'/en/')});
-test('root redirect preserves query and hash',()=>assert.equal(run('ar',false,'?ref=abc','#main'),'/ar/?ref=abc#main'));
-test('generated root is styled language page with en/ar links',()=>{const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.ok(html.includes('Choose your language'));assert.ok(html.includes('/en/'));assert.ok(html.includes('/ar/'))});
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
+const script=fs.readFileSync(new URL('../public/language-preference-v12.js',import.meta.url),'utf8');
+function run(saved,blocked=false,search='',hash=''){let target;vm.runInNewContext(script,{localStorage:{getItem(k){assert.equal(k,'interior-language');if(blocked)throw Error('blocked');return saved}},location:{search,hash,replace(v){target=v}}});return target}
+test('first visit stays on direct English homepage',()=>assert.equal(run(null),undefined));
+test('saved Arabic switches directly to Arabic',()=>assert.equal(run('ar'),'/ar/'));
+test('blocked storage stays on English homepage',()=>assert.equal(run('ar',true),undefined));
+test('Arabic preference preserves query and hash',()=>assert.equal(run('ar',false,'?ref=abc','#main'),'/ar/?ref=abc#main'));
+test('generated root mounts homepage without selection or refresh',()=>{const h=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.match(h,/src="\/language-preference-v12.js"/);assert.match(h,/IndexPage.jsx/);assert.doesNotMatch(h,/Choose your language|http-equiv="refresh"/)});
