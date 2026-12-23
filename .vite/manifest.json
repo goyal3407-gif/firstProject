@@ -1,0 +1,200 @@
+{
+  "_AboutPage-B7ak2tDH.js": {
+    "file": "assets/AboutPage-B7ak2tDH.js",
+    "name": "AboutPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_ArticlePage-D2ADsG2D.js": {
+    "file": "assets/ArticlePage-D2ADsG2D.js",
+    "name": "ArticlePage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_AssistantPage-BzvFQVeM.js": {
+    "file": "assets/AssistantPage-BzvFQVeM.js",
+    "name": "AssistantPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_CareersPage-DJPiYHfN.js": {
+    "file": "assets/CareersPage-DJPiYHfN.js",
+    "name": "CareersPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_CataloguePage-D7n_t8sQ.js": {
+    "file": "assets/CataloguePage-D7n_t8sQ.js",
+    "name": "CataloguePage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_CeilingsPage-BM6ivAXt.js": {
+    "file": "assets/CeilingsPage-BM6ivAXt.js",
+    "name": "CeilingsPage",
+    "imports": [
+      "_editorial-pages-Discover-Bvza0jaf.js",
+      "_main-D6SvApMx.js",
+      "_studios-AreaCalculator-m8XwaD15.js"
+    ]
+  },
+  "_ContactPage-DOOch6tg.js": {
+    "file": "assets/ContactPage-DOOch6tg.js",
+    "name": "ContactPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_commercial-utils-DHVi_MbD.js",
+      "_delivery-CRkbWiyx.js"
+    ]
+  },
+  "_DesignPage-DOk1TEWz.js": {
+    "file": "assets/DesignPage-DOk1TEWz.js",
+    "name": "DesignPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_commercial-utils-DHVi_MbD.js"
+    ]
+  },
+  "_EditorialIndex-w2GmVcBA.js": {
+    "file": "assets/EditorialIndex-w2GmVcBA.js",
+    "name": "EditorialIndex",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_GlobalSearch-CL9XPVtB.js": {
+    "file": "assets/GlobalSearch-CL9XPVtB.js",
+    "name": "GlobalSearch",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_ultra-utils-CyrUkYx5.js"
+    ]
+  },
+  "_GypsumPage-BiXWSmYb.js": {
+    "file": "assets/GypsumPage-BiXWSmYb.js",
+    "name": "GypsumPage",
+    "imports": [
+      "_editorial-pages-Discover-Bvza0jaf.js",
+      "_main-D6SvApMx.js",
+      "_studios-AreaCalculator-m8XwaD15.js"
+    ]
+  },
+  "_IndexPage-B-e_sk0m.js": {
+    "file": "assets/IndexPage-B-e_sk0m.js",
+    "name": "IndexPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_ultra-utils-CyrUkYx5.js",
+      "_editorial-pages-Discover-Bvza0jaf.js"
+    ]
+  },
+  "_PaintingPage-CKlCUUlV.js": {
+    "file": "assets/PaintingPage-CKlCUUlV.js",
+    "name": "PaintingPage",
+    "imports": [
+      "_editorial-pages-Discover-Bvza0jaf.js",
+      "_main-D6SvApMx.js",
+      "_studios-AreaCalculator-m8XwaD15.js"
+    ]
+  },
+  "_PrivacyPage-DIGPi5zp.js": {
+    "file": "assets/PrivacyPage-DIGPi5zp.js",
+    "name": "PrivacyPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_ProjectsPage-BdqQ6KgW.js": {
+    "file": "assets/ProjectsPage-BdqQ6KgW.js",
+    "name": "ProjectsPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_ServicesPage-ai8qwXMf.js": {
+    "file": "assets/ServicesPage-ai8qwXMf.js",
+    "name": "ServicesPage",
+    "imports": [
+      "_editorial-pages-Discover-Bvza0jaf.js",
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_SupportPage-D9zLW1HN.js": {
+    "file": "assets/SupportPage-D9zLW1HN.js",
+    "name": "SupportPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_delivery-CRkbWiyx.js"
+    ]
+  },
+  "_TermsPage-6EcoyRny.js": {
+    "file": "assets/TermsPage-6EcoyRny.js",
+    "name": "TermsPage",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_ToolsPage-DHRW84Vs.js": {
+    "file": "assets/ToolsPage-DHRW84Vs.js",
+    "name": "ToolsPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_ultra-utils-CyrUkYx5.js"
+    ]
+  },
+  "_VisitPage-DnRykbLT.js": {
+    "file": "assets/VisitPage-DnRykbLT.js",
+    "name": "VisitPage",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_delivery-CRkbWiyx.js",
+      "_commercial-utils-DHVi_MbD.js"
+    ]
+  },
+  "_commercial-utils-DHVi_MbD.js": {
+    "file": "assets/commercial-utils-DHVi_MbD.js",
+    "name": "commercial-utils"
+  },
+  "_delivery-CRkbWiyx.js": {
+    "file": "assets/delivery-CRkbWiyx.js",
+    "name": "delivery",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_editorial-pages-Discover-Bvza0jaf.js": {
+    "file": "assets/editorial-pages-Discover-Bvza0jaf.js",
+    "name": "editorial-pages-Discover",
+    "imports": [
+      "_main-D6SvApMx.js"
+    ]
+  },
+  "_main-BAbLbCFh.css": {
+    "file": "assets/main-BAbLbCFh.css",
+    "src": "_main-BAbLbCFh.css"
+  },
+  "_main-D6SvApMx.js": {
+    "file": "assets/main-D6SvApMx.js",
+    "name": "main",
+    "css": [
+      "assets/main-BAbLbCFh.css"
+    ]
+  },
+  "_studios-AreaCalculator-m8XwaD15.js": {
+    "file": "assets/studios-AreaCalculator-m8XwaD15.js",
+    "name": "studios-AreaCalculator",
+    "imports": [
+      "_main-D6SvApMx.js",
+      "_delivery-CRkbWiyx.js"
+    ]
+  },
+  "_ultra-utils-CyrUkYx5.js": {
+    "file": "assets/ultra-utils-CyrUkYx5.js",
+    "name": "ultra-utils"
+  }
+}
