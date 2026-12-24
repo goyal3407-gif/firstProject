@@ -1,0 +1,224 @@
+[
+  {
+    "test": "valid draft",
+    "path": "en/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "whitespace rejected",
+    "path": "en/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "invalid phone rejected",
+    "path": "en/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "past date rejected",
+    "path": "en/site-inspection/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "paired dimensions required",
+    "path": "en/plan/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "area calculation",
+    "path": "en/plan/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "support reference",
+    "path": "en/support/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "wizard back/next/brief",
+    "path": "en/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "search paging",
+    "path": "en/search/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "search synonym",
+    "path": "en/search/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish ivory",
+    "path": "en/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish limestone",
+    "path": "en/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish clay",
+    "path": "en/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish charcoal",
+    "path": "en/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish ivory",
+    "path": "en/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish limestone",
+    "path": "en/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish clay",
+    "path": "en/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish charcoal",
+    "path": "en/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "valid draft",
+    "path": "ar/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "whitespace rejected",
+    "path": "ar/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "invalid phone rejected",
+    "path": "ar/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "past date rejected",
+    "path": "ar/site-inspection/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "paired dimensions required",
+    "path": "ar/plan/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "area calculation",
+    "path": "ar/plan/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "support reference",
+    "path": "ar/support/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "wizard back/next/brief",
+    "path": "ar/contact/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "search paging",
+    "path": "ar/search/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "search synonym",
+    "path": "ar/search/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish ivory",
+    "path": "ar/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish limestone",
+    "path": "ar/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish clay",
+    "path": "ar/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish charcoal",
+    "path": "ar/index.html",
+    "width": 390,
+    "status": "PASS"
+  },
+  {
+    "test": "finish ivory",
+    "path": "ar/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish limestone",
+    "path": "ar/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish clay",
+    "path": "ar/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "finish charcoal",
+    "path": "ar/index.html",
+    "width": 1440,
+    "status": "PASS"
+  },
+  {
+    "test": "root finish clay",
+    "path": "index.html",
+    "width": 390,
+    "status": "PASS"
+  }
+]

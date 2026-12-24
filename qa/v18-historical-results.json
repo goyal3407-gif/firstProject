@@ -1,0 +1,16 @@
+{
+  "html_files": 91,
+  "local_references_checked": 4143,
+  "static_errors": [],
+  "responsive_checks": 207,
+  "responsive_issues": [],
+  "runtime_errors": [],
+  "interaction_tests": [
+    "Mobile menu open/Escape",
+    "Project brief / area / email and WhatsApp draft (not sent)",
+    "Comparison slider",
+    "Assembly controls",
+    "Arabic search"
+  ],
+  "method": "Chromium inline local HTML/CSS/JS and image data harness; no HTTP navigation."
+}
