@@ -1,5 +1,5 @@
 import React from 'react';
-import {pathFor} from './routes.js';
+import {sitePathFor as pathFor} from './routes.js';
 const t=(l,a,b)=>l==='ar'?b:a;
 const resources=[['design','Design studio','استوديو التصميم','Explore room finishes and ceiling lighting.','استكشف التشطيبات وإضاءة السقف.'],['catalogue','Service catalogue','كتالوج الخدمات','A printable overview of specialist trades.','نظرة قابلة للطباعة على الخدمات.'],['visit','Site inspection','معاينة الموقع','Prepare a preferred inspection date and scope.','جهز موعد المعاينة والنطاق المطلوب.'],['assistant','Project assistant','مساعد المشروع','Find the right service through guided questions.','اعثر على الخدمة المناسبة عبر أسئلة إرشادية.']];
 export function CommercialLinks({lang}){return <section className="master-resources"><div className="wrap section"><p className="eyebrow">{t(lang,'PROJECT RESOURCES','موارد المشروع')}</p><h2>{t(lang,'Make the next move with confidence.','اتخذ الخطوة التالية بثقة.')}</h2><div className="master-grid">{resources.map(([id,en,ar,d,da],i)=><a key={id} href={pathFor(lang,id)}><small>0{i+1} /</small><h3>{t(lang,en,ar)}</h3><p>{t(lang,d,da)}</p><span aria-hidden="true">↗</span></a>)}</div></div></section>}

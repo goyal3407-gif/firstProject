@@ -1,0 +1,7 @@
+{
+  "method": "Unbundled source CSS totals only; not emitted transfer or Lighthouse; gzip combined stream",
+  "baseline_bytes": 104483,
+  "baseline_gzip": 22192,
+  "candidate_bytes": 94544,
+  "candidate_gzip": 19996
+}

@@ -1,0 +1,9386 @@
+{
+  "renderer": "React 18.2 component harness; Chromium; file manifest only, no production network",
+  "results": [
+    {
+      "route": "root",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10243
+    },
+    {
+      "route": "en/design-studio",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8693
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8379
+    },
+    {
+      "route": "en/catalogue",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3138
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3054
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2036
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2011
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1985
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1988
+    },
+    {
+      "route": "en/careers",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1393
+    },
+    {
+      "route": "ar/careers",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1354
+    },
+    {
+      "route": "en/terms",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1835
+    },
+    {
+      "route": "ar/terms",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1786
+    },
+    {
+      "route": "en/",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10243
+    },
+    {
+      "route": "ar/",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 9984
+    },
+    {
+      "route": "en/services",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3913
+    },
+    {
+      "route": "ar/services",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3777
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6491
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6213
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6466
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6245
+    },
+    {
+      "route": "en/services/painting",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6584
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6299
+    },
+    {
+      "route": "en/projects",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3284
+    },
+    {
+      "route": "ar/projects",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3216
+    },
+    {
+      "route": "en/about",
+      "w": 320,
+      "actual": 311,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4729
+    },
+    {
+      "route": "ar/about",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4493
+    },
+    {
+      "route": "en/contact",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3616
+    },
+    {
+      "route": "ar/contact",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3368
+    },
+    {
+      "route": "en/support",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2794
+    },
+    {
+      "route": "ar/support",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2666
+    },
+    {
+      "route": "en/guides",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3982
+    },
+    {
+      "route": "ar/guides",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3920
+    },
+    {
+      "route": "en/solutions",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2114
+    },
+    {
+      "route": "ar/solutions",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2028
+    },
+    {
+      "route": "en/tools",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5478
+    },
+    {
+      "route": "ar/tools",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5070
+    },
+    {
+      "route": "en/search",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3318
+    },
+    {
+      "route": "ar/search",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3208
+    },
+    {
+      "route": "en/privacy",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2669
+    },
+    {
+      "route": "ar/privacy",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2510
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4006
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3720
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3748
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3516
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3623
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3529
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3973
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3730
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4016
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3763
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3689
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3448
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3578
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3443
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3677
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3461
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3683
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3609
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4022
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3822
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3914
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3541
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3811
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3541
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3799
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 320,
+      "actual": 305,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3579
+    },
+    {
+      "route": "root",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10217
+    },
+    {
+      "route": "en/design-studio",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8460
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8132
+    },
+    {
+      "route": "en/catalogue",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3134
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3044
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2019
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1991
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1968
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1968
+    },
+    {
+      "route": "en/careers",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1330
+    },
+    {
+      "route": "ar/careers",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1300
+    },
+    {
+      "route": "en/terms",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1722
+    },
+    {
+      "route": "ar/terms",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1656
+    },
+    {
+      "route": "en/",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10217
+    },
+    {
+      "route": "ar/",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 9876
+    },
+    {
+      "route": "en/services",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3788
+    },
+    {
+      "route": "ar/services",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3695
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6300
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6010
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6275
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6002
+    },
+    {
+      "route": "en/services/painting",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6319
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6137
+    },
+    {
+      "route": "en/projects",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3070
+    },
+    {
+      "route": "ar/projects",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3117
+    },
+    {
+      "route": "en/about",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4612
+    },
+    {
+      "route": "ar/about",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4432
+    },
+    {
+      "route": "en/contact",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3469
+    },
+    {
+      "route": "ar/contact",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3199
+    },
+    {
+      "route": "en/support",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2601
+    },
+    {
+      "route": "ar/support",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2577
+    },
+    {
+      "route": "en/guides",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3750
+    },
+    {
+      "route": "ar/guides",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3621
+    },
+    {
+      "route": "en/solutions",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2042
+    },
+    {
+      "route": "ar/solutions",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1978
+    },
+    {
+      "route": "en/tools",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5240
+    },
+    {
+      "route": "ar/tools",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4979
+    },
+    {
+      "route": "en/search",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3203
+    },
+    {
+      "route": "ar/search",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3111
+    },
+    {
+      "route": "en/privacy",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2552
+    },
+    {
+      "route": "ar/privacy",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2341
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3821
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3532
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3637
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3316
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3518
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3230
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3789
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3554
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3813
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3573
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3526
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3291
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3473
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3223
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3499
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3259
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3609
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3370
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3825
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3619
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3641
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3462
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3608
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3430
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3645
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 360,
+      "actual": 345,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3387
+    },
+    {
+      "route": "root",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10027
+    },
+    {
+      "route": "en/design-studio",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7481
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7275
+    },
+    {
+      "route": "en/catalogue",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3178
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3085
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1851
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1824
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1622
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1618
+    },
+    {
+      "route": "en/careers",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1332
+    },
+    {
+      "route": "ar/careers",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1276
+    },
+    {
+      "route": "en/terms",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1726
+    },
+    {
+      "route": "ar/terms",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1660
+    },
+    {
+      "route": "en/",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10027
+    },
+    {
+      "route": "ar/",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 9637
+    },
+    {
+      "route": "en/services",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3814
+    },
+    {
+      "route": "ar/services",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3677
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6233
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6012
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6201
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6032
+    },
+    {
+      "route": "en/services/painting",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6350
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6168
+    },
+    {
+      "route": "en/projects",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3101
+    },
+    {
+      "route": "ar/projects",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3147
+    },
+    {
+      "route": "en/about",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4562
+    },
+    {
+      "route": "ar/about",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4394
+    },
+    {
+      "route": "en/contact",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3329
+    },
+    {
+      "route": "ar/contact",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3133
+    },
+    {
+      "route": "en/support",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2574
+    },
+    {
+      "route": "ar/support",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2504
+    },
+    {
+      "route": "en/guides",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3724
+    },
+    {
+      "route": "ar/guides",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3597
+    },
+    {
+      "route": "en/solutions",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2014
+    },
+    {
+      "route": "ar/solutions",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1978
+    },
+    {
+      "route": "en/tools",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5241
+    },
+    {
+      "route": "ar/tools",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4992
+    },
+    {
+      "route": "en/search",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3150
+    },
+    {
+      "route": "ar/search",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3111
+    },
+    {
+      "route": "en/privacy",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2488
+    },
+    {
+      "route": "ar/privacy",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2233
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3795
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3503
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3530
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3316
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3459
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3187
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3696
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3526
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3722
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3500
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3471
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3291
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3414
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3223
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3447
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3259
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3459
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3370
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3767
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3589
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3576
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3433
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3550
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3325
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3586
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 375,
+      "actual": 360,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3325
+    },
+    {
+      "route": "root",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10022
+    },
+    {
+      "route": "en/design-studio",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7349
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7224
+    },
+    {
+      "route": "en/catalogue",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3194
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3127
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1832
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1805
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1626
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1616
+    },
+    {
+      "route": "en/careers",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1334
+    },
+    {
+      "route": "ar/careers",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1278
+    },
+    {
+      "route": "en/terms",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1729
+    },
+    {
+      "route": "ar/terms",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1665
+    },
+    {
+      "route": "en/",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10022
+    },
+    {
+      "route": "ar/",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 9700
+    },
+    {
+      "route": "en/services",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3839
+    },
+    {
+      "route": "ar/services",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3702
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6199
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6013
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6126
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6007
+    },
+    {
+      "route": "en/services/painting",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6302
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6172
+    },
+    {
+      "route": "en/projects",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3102
+    },
+    {
+      "route": "ar/projects",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3178
+    },
+    {
+      "route": "en/about",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4516
+    },
+    {
+      "route": "ar/about",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4382
+    },
+    {
+      "route": "en/contact",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3276
+    },
+    {
+      "route": "ar/contact",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3133
+    },
+    {
+      "route": "en/support",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2574
+    },
+    {
+      "route": "ar/support",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2504
+    },
+    {
+      "route": "en/guides",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3618
+    },
+    {
+      "route": "ar/guides",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3597
+    },
+    {
+      "route": "en/solutions",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2014
+    },
+    {
+      "route": "ar/solutions",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1978
+    },
+    {
+      "route": "en/tools",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5144
+    },
+    {
+      "route": "ar/tools",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4930
+    },
+    {
+      "route": "en/search",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3124
+    },
+    {
+      "route": "ar/search",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3111
+    },
+    {
+      "route": "en/privacy",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2488
+    },
+    {
+      "route": "ar/privacy",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2233
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3768
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3470
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3424
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3283
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3412
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3187
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3663
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3496
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3625
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3470
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3418
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3291
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3367
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3175
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3373
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3229
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3386
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3291
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3740
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3527
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3517
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3371
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3495
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3295
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3528
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 390,
+      "actual": 375,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3295
+    },
+    {
+      "route": "root",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10099
+    },
+    {
+      "route": "en/design-studio",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7278
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7180
+    },
+    {
+      "route": "en/catalogue",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3265
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3142
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1838
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1786
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1599
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1595
+    },
+    {
+      "route": "en/careers",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1309
+    },
+    {
+      "route": "ar/careers",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1281
+    },
+    {
+      "route": "en/terms",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1679
+    },
+    {
+      "route": "ar/terms",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1676
+    },
+    {
+      "route": "en/",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10099
+    },
+    {
+      "route": "ar/",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 9828
+    },
+    {
+      "route": "en/services",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3774
+    },
+    {
+      "route": "ar/services",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3748
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6185
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5994
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6110
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5958
+    },
+    {
+      "route": "en/services/painting",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6336
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6122
+    },
+    {
+      "route": "en/projects",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3154
+    },
+    {
+      "route": "ar/projects",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3198
+    },
+    {
+      "route": "en/about",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4409
+    },
+    {
+      "route": "ar/about",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4423
+    },
+    {
+      "route": "en/contact",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3260
+    },
+    {
+      "route": "ar/contact",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "en/support",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2531
+    },
+    {
+      "route": "ar/support",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2505
+    },
+    {
+      "route": "en/guides",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3621
+    },
+    {
+      "route": "ar/guides",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3500
+    },
+    {
+      "route": "en/solutions",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1990
+    },
+    {
+      "route": "ar/solutions",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1981
+    },
+    {
+      "route": "en/tools",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5100
+    },
+    {
+      "route": "ar/tools",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4953
+    },
+    {
+      "route": "en/search",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3072
+    },
+    {
+      "route": "ar/search",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3012
+    },
+    {
+      "route": "en/privacy",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2400
+    },
+    {
+      "route": "ar/privacy",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2212
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3654
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3455
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3406
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3253
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3392
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3172
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3616
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3510
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3634
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3455
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3392
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3249
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3312
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3130
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3254
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3175
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3372
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3306
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3728
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3515
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3439
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3278
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3479
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3278
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3511
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 414,
+      "actual": 399,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3278
+    },
+    {
+      "route": "root",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10225
+    },
+    {
+      "route": "en/design-studio",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7225
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7066
+    },
+    {
+      "route": "en/catalogue",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3435
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3304
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1827
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1742
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1610
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1614
+    },
+    {
+      "route": "en/careers",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1291
+    },
+    {
+      "route": "ar/careers",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1263
+    },
+    {
+      "route": "en/terms",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1679
+    },
+    {
+      "route": "ar/terms",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1687
+    },
+    {
+      "route": "en/",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10225
+    },
+    {
+      "route": "ar/",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10132
+    },
+    {
+      "route": "en/services",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3809
+    },
+    {
+      "route": "ar/services",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3750
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6159
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6075
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6167
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6063
+    },
+    {
+      "route": "en/services/painting",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6369
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6233
+    },
+    {
+      "route": "en/projects",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3249
+    },
+    {
+      "route": "ar/projects",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3325
+    },
+    {
+      "route": "en/about",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4424
+    },
+    {
+      "route": "ar/about",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4416
+    },
+    {
+      "route": "en/contact",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3095
+    },
+    {
+      "route": "ar/contact",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3058
+    },
+    {
+      "route": "en/support",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2511
+    },
+    {
+      "route": "ar/support",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2484
+    },
+    {
+      "route": "en/guides",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3558
+    },
+    {
+      "route": "ar/guides",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3436
+    },
+    {
+      "route": "en/solutions",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1976
+    },
+    {
+      "route": "ar/solutions",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1971
+    },
+    {
+      "route": "en/tools",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5035
+    },
+    {
+      "route": "ar/tools",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4960
+    },
+    {
+      "route": "en/search",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3026
+    },
+    {
+      "route": "ar/search",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2949
+    },
+    {
+      "route": "en/privacy",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2319
+    },
+    {
+      "route": "ar/privacy",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2166
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3588
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3424
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3404
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3220
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3391
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3136
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3477
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3429
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3510
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3325
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3332
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3188
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3298
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3117
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3266
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3167
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3286
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3286
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3570
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3410
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3399
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3295
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3380
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3295
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3445
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 480,
+      "actual": 465,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3267
+    },
+    {
+      "route": "root",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7729
+    },
+    {
+      "route": "en/design-studio",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5972
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5942
+    },
+    {
+      "route": "en/catalogue",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2391
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2342
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1714
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1681
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1559
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1432
+    },
+    {
+      "route": "en/careers",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1315
+    },
+    {
+      "route": "ar/careers",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1286
+    },
+    {
+      "route": "en/terms",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1474
+    },
+    {
+      "route": "ar/terms",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1451
+    },
+    {
+      "route": "en/",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7729
+    },
+    {
+      "route": "ar/",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7472
+    },
+    {
+      "route": "en/services",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2912
+    },
+    {
+      "route": "ar/services",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2920
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4494
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4337
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4710
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4583
+    },
+    {
+      "route": "en/services/painting",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4624
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4464
+    },
+    {
+      "route": "en/projects",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2518
+    },
+    {
+      "route": "ar/projects",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2470
+    },
+    {
+      "route": "en/about",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3551
+    },
+    {
+      "route": "ar/about",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3318
+    },
+    {
+      "route": "en/contact",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2552
+    },
+    {
+      "route": "ar/contact",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2485
+    },
+    {
+      "route": "en/support",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2134
+    },
+    {
+      "route": "ar/support",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2100
+    },
+    {
+      "route": "en/guides",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2558
+    },
+    {
+      "route": "ar/guides",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2482
+    },
+    {
+      "route": "en/solutions",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1680
+    },
+    {
+      "route": "ar/solutions",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1674
+    },
+    {
+      "route": "en/tools",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4768
+    },
+    {
+      "route": "ar/tools",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4639
+    },
+    {
+      "route": "en/search",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2315
+    },
+    {
+      "route": "ar/search",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2346
+    },
+    {
+      "route": "en/privacy",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1897
+    },
+    {
+      "route": "ar/privacy",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1867
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2896
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2790
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2576
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2564
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2576
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2538
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2896
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2787
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2896
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2787
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2639
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2492
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2608
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2564
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2608
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2492
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2666
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2564
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2934
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2863
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2799
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2725
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2799
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2725
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2799
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 768,
+      "actual": 753,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2758
+    },
+    {
+      "route": "root",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7689
+    },
+    {
+      "route": "en/design-studio",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6043
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6023
+    },
+    {
+      "route": "en/catalogue",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2440
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2412
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1729
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1697
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1504
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1443
+    },
+    {
+      "route": "en/careers",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1330
+    },
+    {
+      "route": "ar/careers",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1302
+    },
+    {
+      "route": "en/terms",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1487
+    },
+    {
+      "route": "ar/terms",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1469
+    },
+    {
+      "route": "en/",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7689
+    },
+    {
+      "route": "ar/",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7471
+    },
+    {
+      "route": "en/services",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2936
+    },
+    {
+      "route": "ar/services",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2903
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4438
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4379
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4647
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4626
+    },
+    {
+      "route": "en/services/painting",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4529
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4455
+    },
+    {
+      "route": "en/projects",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2565
+    },
+    {
+      "route": "ar/projects",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2528
+    },
+    {
+      "route": "en/about",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3537
+    },
+    {
+      "route": "ar/about",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3333
+    },
+    {
+      "route": "en/contact",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2553
+    },
+    {
+      "route": "ar/contact",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2476
+    },
+    {
+      "route": "en/support",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2109
+    },
+    {
+      "route": "ar/support",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2104
+    },
+    {
+      "route": "en/guides",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2525
+    },
+    {
+      "route": "ar/guides",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2497
+    },
+    {
+      "route": "en/solutions",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1693
+    },
+    {
+      "route": "ar/solutions",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1688
+    },
+    {
+      "route": "en/tools",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4729
+    },
+    {
+      "route": "ar/tools",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4666
+    },
+    {
+      "route": "en/search",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2328
+    },
+    {
+      "route": "ar/search",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2336
+    },
+    {
+      "route": "en/privacy",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1914
+    },
+    {
+      "route": "ar/privacy",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1781
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2855
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2777
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2568
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2589
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2568
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2563
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2914
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2777
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2914
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2777
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2629
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2485
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2568
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2560
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2535
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2511
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2662
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2560
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2914
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2826
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2817
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2716
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2817
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2716
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2817
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 820,
+      "actual": 805,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2716
+    },
+    {
+      "route": "root",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6511
+    },
+    {
+      "route": "en/design-studio",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6132
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6214
+    },
+    {
+      "route": "en/catalogue",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2680
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2675
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1776
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1735
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1385
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1309
+    },
+    {
+      "route": "en/careers",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1343
+    },
+    {
+      "route": "ar/careers",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1344
+    },
+    {
+      "route": "en/terms",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1440
+    },
+    {
+      "route": "ar/terms",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1473
+    },
+    {
+      "route": "en/",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6511
+    },
+    {
+      "route": "ar/",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6498
+    },
+    {
+      "route": "en/services",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2930
+    },
+    {
+      "route": "ar/services",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2930
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4522
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4494
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4785
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4722
+    },
+    {
+      "route": "en/services/painting",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4481
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4462
+    },
+    {
+      "route": "en/projects",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2577
+    },
+    {
+      "route": "ar/projects",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2682
+    },
+    {
+      "route": "en/about",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3099
+    },
+    {
+      "route": "ar/about",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3045
+    },
+    {
+      "route": "en/contact",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2437
+    },
+    {
+      "route": "ar/contact",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2439
+    },
+    {
+      "route": "en/support",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2021
+    },
+    {
+      "route": "ar/support",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2025
+    },
+    {
+      "route": "en/guides",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2478
+    },
+    {
+      "route": "ar/guides",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2461
+    },
+    {
+      "route": "en/solutions",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1680
+    },
+    {
+      "route": "ar/solutions",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1663
+    },
+    {
+      "route": "en/tools",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4189
+    },
+    {
+      "route": "ar/tools",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4096
+    },
+    {
+      "route": "en/search",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2291
+    },
+    {
+      "route": "ar/search",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2308
+    },
+    {
+      "route": "en/privacy",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1922
+    },
+    {
+      "route": "ar/privacy",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1799
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2813
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2793
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2540
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2598
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2506
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2592
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2781
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2762
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2747
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2795
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2558
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2527
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2506
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2624
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2540
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2534
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2591
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2625
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2747
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2891
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2781
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2730
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2748
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2697
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2747
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 1024,
+      "actual": 1009,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2697
+    },
+    {
+      "route": "root",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7459
+    },
+    {
+      "route": "en/design-studio",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6842
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 6953
+    },
+    {
+      "route": "en/catalogue",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3120
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3076
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1945
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1894
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1502
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1450
+    },
+    {
+      "route": "en/careers",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1494
+    },
+    {
+      "route": "ar/careers",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1496
+    },
+    {
+      "route": "en/terms",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1653
+    },
+    {
+      "route": "ar/terms",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1619
+    },
+    {
+      "route": "en/",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7459
+    },
+    {
+      "route": "ar/",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7516
+    },
+    {
+      "route": "en/services",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2657
+    },
+    {
+      "route": "ar/services",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2622
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4795
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4715
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5093
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5001
+    },
+    {
+      "route": "en/services/painting",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4623
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4586
+    },
+    {
+      "route": "en/projects",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2855
+    },
+    {
+      "route": "ar/projects",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2995
+    },
+    {
+      "route": "en/about",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3283
+    },
+    {
+      "route": "ar/about",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3286
+    },
+    {
+      "route": "en/contact",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2512
+    },
+    {
+      "route": "ar/contact",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2527
+    },
+    {
+      "route": "en/support",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2088
+    },
+    {
+      "route": "ar/support",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2097
+    },
+    {
+      "route": "en/guides",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2486
+    },
+    {
+      "route": "ar/guides",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2533
+    },
+    {
+      "route": "en/solutions",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1636
+    },
+    {
+      "route": "ar/solutions",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1626
+    },
+    {
+      "route": "en/tools",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4390
+    },
+    {
+      "route": "ar/tools",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4373
+    },
+    {
+      "route": "en/search",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2184
+    },
+    {
+      "route": "ar/search",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2212
+    },
+    {
+      "route": "en/privacy",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2087
+    },
+    {
+      "route": "ar/privacy",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2085
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2857
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2911
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2801
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2886
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2788
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2852
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2883
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2846
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2757
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2879
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2857
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2814
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2820
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2879
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2801
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2773
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2857
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3025
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2847
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2879
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2761
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2701
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2728
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2701
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2793
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 1280,
+      "actual": 1265,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2701
+    },
+    {
+      "route": "root",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8155
+    },
+    {
+      "route": "en/design-studio",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7225
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7292
+    },
+    {
+      "route": "en/catalogue",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3414
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3383
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2023
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1983
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1579
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1505
+    },
+    {
+      "route": "en/careers",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1588
+    },
+    {
+      "route": "ar/careers",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1590
+    },
+    {
+      "route": "en/terms",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1746
+    },
+    {
+      "route": "ar/terms",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1715
+    },
+    {
+      "route": "en/",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8155
+    },
+    {
+      "route": "ar/",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 8150
+    },
+    {
+      "route": "en/services",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2814
+    },
+    {
+      "route": "ar/services",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2777
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4973
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4986
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5275
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5281
+    },
+    {
+      "route": "en/services/painting",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4920
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4905
+    },
+    {
+      "route": "en/projects",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3053
+    },
+    {
+      "route": "ar/projects",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3208
+    },
+    {
+      "route": "en/about",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3462
+    },
+    {
+      "route": "ar/about",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3463
+    },
+    {
+      "route": "en/contact",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2543
+    },
+    {
+      "route": "ar/contact",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2559
+    },
+    {
+      "route": "en/support",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2100
+    },
+    {
+      "route": "ar/support",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2108
+    },
+    {
+      "route": "en/guides",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2513
+    },
+    {
+      "route": "ar/guides",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2575
+    },
+    {
+      "route": "en/solutions",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1671
+    },
+    {
+      "route": "ar/solutions",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1678
+    },
+    {
+      "route": "en/tools",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4509
+    },
+    {
+      "route": "ar/tools",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4518
+    },
+    {
+      "route": "en/search",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2236
+    },
+    {
+      "route": "ar/search",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2229
+    },
+    {
+      "route": "en/privacy",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2169
+    },
+    {
+      "route": "ar/privacy",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2170
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2975
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2916
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2937
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2943
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2937
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2844
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2969
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2878
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2934
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2943
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2916
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2823
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3115
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2934
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2969
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2848
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2791
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2815
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2791
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2880
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 1440,
+      "actual": 1425,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2791
+    },
+    {
+      "route": "root",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10066
+    },
+    {
+      "route": "en/design-studio",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7809
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7877
+    },
+    {
+      "route": "en/catalogue",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4057
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4064
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2160
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2157
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1682
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1678
+    },
+    {
+      "route": "en/careers",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1761
+    },
+    {
+      "route": "ar/careers",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1763
+    },
+    {
+      "route": "en/terms",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1878
+    },
+    {
+      "route": "ar/terms",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1894
+    },
+    {
+      "route": "en/",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10066
+    },
+    {
+      "route": "ar/",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10160
+    },
+    {
+      "route": "en/services",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3070
+    },
+    {
+      "route": "ar/services",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3087
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5485
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5487
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5928
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5831
+    },
+    {
+      "route": "en/services/painting",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5705
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5681
+    },
+    {
+      "route": "en/projects",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3449
+    },
+    {
+      "route": "ar/projects",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3611
+    },
+    {
+      "route": "en/about",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3629
+    },
+    {
+      "route": "ar/about",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3664
+    },
+    {
+      "route": "en/contact",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2601
+    },
+    {
+      "route": "ar/contact",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2619
+    },
+    {
+      "route": "en/support",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2123
+    },
+    {
+      "route": "ar/support",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2131
+    },
+    {
+      "route": "en/guides",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2516
+    },
+    {
+      "route": "ar/guides",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2563
+    },
+    {
+      "route": "en/solutions",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1718
+    },
+    {
+      "route": "ar/solutions",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1725
+    },
+    {
+      "route": "en/tools",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4788
+    },
+    {
+      "route": "ar/tools",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4847
+    },
+    {
+      "route": "en/search",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2237
+    },
+    {
+      "route": "ar/search",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2257
+    },
+    {
+      "route": "en/privacy",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2264
+    },
+    {
+      "route": "ar/privacy",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2271
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3112
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3071
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3027
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3047
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2943
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3015
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3059
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2958
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3060
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3225
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3024
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2938
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2906
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 1920,
+      "actual": 1905,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "root",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10279
+    },
+    {
+      "route": "en/design-studio",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7799
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7867
+    },
+    {
+      "route": "en/catalogue",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4048
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4054
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2150
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2147
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1672
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1669
+    },
+    {
+      "route": "en/careers",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1751
+    },
+    {
+      "route": "ar/careers",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1753
+    },
+    {
+      "route": "en/terms",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1868
+    },
+    {
+      "route": "ar/terms",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1884
+    },
+    {
+      "route": "en/",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10279
+    },
+    {
+      "route": "ar/",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10372
+    },
+    {
+      "route": "en/services",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3070
+    },
+    {
+      "route": "ar/services",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3087
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5485
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5487
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5928
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5831
+    },
+    {
+      "route": "en/services/painting",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5705
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5681
+    },
+    {
+      "route": "en/projects",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3449
+    },
+    {
+      "route": "ar/projects",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3611
+    },
+    {
+      "route": "en/about",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3629
+    },
+    {
+      "route": "ar/about",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3664
+    },
+    {
+      "route": "en/contact",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2601
+    },
+    {
+      "route": "ar/contact",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2619
+    },
+    {
+      "route": "en/support",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2123
+    },
+    {
+      "route": "ar/support",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2131
+    },
+    {
+      "route": "en/guides",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2516
+    },
+    {
+      "route": "ar/guides",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2563
+    },
+    {
+      "route": "en/solutions",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1718
+    },
+    {
+      "route": "ar/solutions",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1725
+    },
+    {
+      "route": "en/tools",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4788
+    },
+    {
+      "route": "ar/tools",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4847
+    },
+    {
+      "route": "en/search",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2237
+    },
+    {
+      "route": "ar/search",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2257
+    },
+    {
+      "route": "en/privacy",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2264
+    },
+    {
+      "route": "ar/privacy",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2271
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3112
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3071
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3027
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3047
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2943
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3015
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3059
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2958
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3060
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3225
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3024
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2938
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2906
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 2560,
+      "actual": 2545,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "root",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10279
+    },
+    {
+      "route": "en/design-studio",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7779
+    },
+    {
+      "route": "ar/design-studio",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 7848
+    },
+    {
+      "route": "en/catalogue",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4028
+    },
+    {
+      "route": "ar/catalogue",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4034
+    },
+    {
+      "route": "en/site-inspection",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2131
+    },
+    {
+      "route": "ar/site-inspection",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2127
+    },
+    {
+      "route": "en/project-assistant",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1653
+    },
+    {
+      "route": "ar/project-assistant",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1649
+    },
+    {
+      "route": "en/careers",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1732
+    },
+    {
+      "route": "ar/careers",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1734
+    },
+    {
+      "route": "en/terms",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1849
+    },
+    {
+      "route": "ar/terms",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1865
+    },
+    {
+      "route": "en/",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10279
+    },
+    {
+      "route": "ar/",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 10372
+    },
+    {
+      "route": "en/services",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3070
+    },
+    {
+      "route": "ar/services",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3087
+    },
+    {
+      "route": "en/services/gypsum",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5485
+    },
+    {
+      "route": "ar/services/gypsum",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5487
+    },
+    {
+      "route": "en/services/false-ceilings",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5928
+    },
+    {
+      "route": "ar/services/false-ceilings",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5831
+    },
+    {
+      "route": "en/services/painting",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5705
+    },
+    {
+      "route": "ar/services/painting",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 5681
+    },
+    {
+      "route": "en/projects",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3449
+    },
+    {
+      "route": "ar/projects",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3611
+    },
+    {
+      "route": "en/about",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3629
+    },
+    {
+      "route": "ar/about",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3664
+    },
+    {
+      "route": "en/contact",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2601
+    },
+    {
+      "route": "ar/contact",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2619
+    },
+    {
+      "route": "en/support",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2123
+    },
+    {
+      "route": "ar/support",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2131
+    },
+    {
+      "route": "en/guides",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2516
+    },
+    {
+      "route": "ar/guides",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2563
+    },
+    {
+      "route": "en/solutions",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1718
+    },
+    {
+      "route": "ar/solutions",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 1725
+    },
+    {
+      "route": "en/tools",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4788
+    },
+    {
+      "route": "ar/tools",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 4847
+    },
+    {
+      "route": "en/search",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2237
+    },
+    {
+      "route": "ar/search",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2257
+    },
+    {
+      "route": "en/privacy",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2264
+    },
+    {
+      "route": "ar/privacy",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2271
+    },
+    {
+      "route": "en/guides/gypsum-vs-cement-board",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/gypsum-vs-cement-board",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3112
+    },
+    {
+      "route": "en/guides/false-ceiling-planning",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/false-ceiling-planning",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3071
+    },
+    {
+      "route": "en/guides/paint-area-calculation",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3027
+    },
+    {
+      "route": "ar/guides/paint-area-calculation",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/moisture-resistant-gypsum",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/moisture-resistant-gypsum",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3047
+    },
+    {
+      "route": "en/guides/office-partition-guide",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2943
+    },
+    {
+      "route": "ar/guides/office-partition-guide",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/renovation-checklist",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3069
+    },
+    {
+      "route": "ar/guides/renovation-checklist",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3015
+    },
+    {
+      "route": "en/guides/paint-finish-comparison",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3059
+    },
+    {
+      "route": "ar/guides/paint-finish-comparison",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/guides/ceiling-lighting-guide",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3006
+    },
+    {
+      "route": "ar/guides/ceiling-lighting-guide",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2958
+    },
+    {
+      "route": "en/guides/quotation-cost-factors",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3060
+    },
+    {
+      "route": "ar/guides/quotation-cost-factors",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3225
+    },
+    {
+      "route": "en/guides/contractor-selection",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3024
+    },
+    {
+      "route": "ar/guides/contractor-selection",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 3079
+    },
+    {
+      "route": "en/solutions/villas",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2938
+    },
+    {
+      "route": "ar/solutions/villas",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/offices",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2906
+    },
+    {
+      "route": "ar/solutions/offices",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    },
+    {
+      "route": "en/solutions/commercial",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2970
+    },
+    {
+      "route": "ar/solutions/commercial",
+      "w": 3840,
+      "actual": 3825,
+      "h1": 1,
+      "broken": [],
+      "missing": [],
+      "skips": 0,
+      "height": 2901
+    }
+  ],
+  "pageErrors": []
+}

@@ -5,5 +5,5 @@ export const designDefaults={wall:0,ceiling:1,light:1,floor:0};
 export function cleanDesign(value={}){const v=value||{};return Object.fromEntries(Object.entries(designDefaults).map(([k,d])=>{const n=Number(v[k]);return [k,v[k]!==undefined&&Number.isInteger(n)&&n>=0&&n<(k==='wall'?palette.length:k==='ceiling'?3:2)?n:d]}));}
 export function designQuery(value){return new URLSearchParams(cleanDesign(value)).toString()}
 export function designFromQuery(q){return cleanDesign(Object.fromEntries(new URLSearchParams(q)))}
-export function dateIsFuture(v,today){return /^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v&&v>=today;}
+export function dateIsFuture(v,today){return /^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v&&v>=today&&Date.parse(v)-Date.parse(today)<=366*86400000;}
 export const themes={forest:['#13251e','#29443b','#d3b682','#f7f4ee'],navy:['#142337','#30465c','#d0b689','#f4f2ed'],graphite:['#202625','#444b48','#c9b79c','#f5f4f0'],sand:['#392f27','#655041','#e1c4a0','#faf5eb']};

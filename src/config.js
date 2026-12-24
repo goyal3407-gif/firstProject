@@ -2,6 +2,14 @@
 // Leave liveMode false until the release checklist is complete.
 export const COMPANY = {
   liveMode: false,
+  deploymentBase: "/firstProject/", // use "/" on a dedicated domain
+  launchApproved: false,
+  contentApproved: false,
+  deliveryVerified: false, // owner approval after contact delivery and content review
+  licence: "", businessHours: "", warranty: "", testimonials: [], certifications: [],
+  approvedServiceAreas: [], // owner verified only
+  leadEndpoint: "", // reserved for verified HTTPS backend; not enabled by this release
+
   theme: "forest", // forest | navy | graphite | sand
   careerEnquiries: false, // enable only with owner approval
   pwa: false, // optional offline public fallback; requires HTTPS and production build
@@ -26,5 +34,5 @@ export const COMPANY = {
   facebook: "",
   maps: "",
   emailjs: { serviceId: "", publicKey: "", quoteTemplateId: "", supportTemplateId: "" }, // Public identifiers only; fixed recipients in provider dashboard.
-  projects: [] // { title, titleAr, category, description, descriptionAr, image, alt }
+  projects: [] // { title, titleAr, category, description, descriptionAr, image, alt, beforeImage, afterImage, location, locationAr, scope, scopeAr, materials, materialsAr, completedOn }
 };

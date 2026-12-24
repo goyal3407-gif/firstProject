@@ -1,0 +1,11 @@
+file:///mnt/data/v15work/UAE_Contractor_V14_1_Responsive_Fix/scripts/release-gate.mjs:2
+if(!live||!COMPANY.seoLaunch||!COMPANY.deliveryVerified||!COMPANY.launchApproved)throw Error('Release blocked: '+[...launchErrors(),...(!COMPANY.seoLaunch?['seoLaunch not enabled']:[])].join('; '));
+                                                                                       ^
+
+Error: Release blocked: real HTTPS domain; English and Arabic company name; liveMode=true; owner launch approval; verified content approval; verified delivery test; owner approved service areas must match public service areas; verified email or WhatsApp; seoLaunch not enabled
+    at file:///mnt/data/v15work/UAE_Contractor_V14_1_Responsive_Fix/scripts/release-gate.mjs:2:88
+    at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.16.0

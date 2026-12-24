@@ -1,6 +1,6 @@
 import React,{useState} from 'react';
 import {ResponsivePhoto} from './images.jsx';
-import {pathFor} from './routes.js';
+import {sitePathFor as pathFor} from './routes.js';
 import {COMPANY} from './config.js';
 const t=(l,e,a)=>l==='ar'?a:e;
 const finishes=[['Ivory','عاجي','#e6ddcb','ceilings'],['Limestone','حجر جيري','#b8a78d','gypsum'],['Clay','طيني','#a77863','painting'],['Charcoal','فحمي','#45463f','painting']];

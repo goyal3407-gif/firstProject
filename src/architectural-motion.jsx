@@ -1,6 +1,6 @@
 import React,{useState} from 'react';
 import {ResponsivePhoto} from './images.jsx';
-import {pathFor} from './routes.js';
+import {sitePathFor as pathFor} from './routes.js';
 const tr=(lang,en,ar)=>lang==='ar'?ar:en;
 const stages=[['Structure','الهيكل'],['Layers','الطبقات'],['Finish','التشطيب']];
 export function ArchitecturalMotion({lang}){

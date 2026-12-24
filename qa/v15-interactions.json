@@ -1,0 +1,19 @@
+{
+  "renderer": "Chromium React 18.2 harness; local images embedded for screenshots; no live sends",
+  "tests": {
+    "quick draft preserved": true,
+    "preview request not sent": true,
+    "no floating conversion control on forms": true,
+    "menu open scroll lock": true,
+    "Escape restores focus and scroll": true,
+    "menu wraps Tab focus": true,
+    "search paint area": true,
+    "Arabic hamza normalization": true,
+    "negative area rejected": true,
+    "oversize partition rejected": true,
+    "invalid BOQ blocks export": true,
+    "local photo invalid MIME rejected": true,
+    "search initially paginated": true
+  },
+  "pageErrors": []
+}

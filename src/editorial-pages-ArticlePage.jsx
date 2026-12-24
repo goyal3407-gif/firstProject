@@ -1,5 +1,5 @@
 import React from 'react';
-import {articles,routeById,pathFor} from './routes.js';
+import {articles,routeById,sitePathFor as pathFor} from './routes.js';
 import {guides} from './editorial.js';
 const tx=(lang,en,ar)=>lang==='ar'?ar:en;
 const label=(lang,id)=>routeById(id)?.[lang]?.title;

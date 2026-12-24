@@ -1,2 +1,2 @@
-import {defineConfig} from 'vite';import {resolve} from 'node:path';import {routes,languages,pathFor,BASE} from './src/routes.js';
-export default defineConfig({base:process.env.BASE_PATH||'/',build:{manifest:true,rollupOptions:{input:Object.fromEntries([['root',resolve('index.html')],['404',resolve('404.html')],...routes.flatMap(r=>languages.map(l=>[l+'-'+r.id,resolve('.'+pathFor(l,r.id).slice(BASE.length-1)+'index.html')]))])}}});
+import {COMPANY} from './src/config.js';import {defineConfig} from 'vite';import {resolve} from 'node:path';import {routes,languages,pathFor} from './src/routes.js';
+export default defineConfig({base:COMPANY.deploymentBase,build:{manifest:true,rollupOptions:{input:Object.fromEntries([['root',resolve('index.html')],['404',resolve('404.html')],...routes.flatMap(r=>languages.map(l=>[l+'-'+r.id,resolve('.'+pathFor(l,r.id)+'index.html')]))])}}});

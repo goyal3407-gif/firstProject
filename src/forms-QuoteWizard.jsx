@@ -1,5 +1,5 @@
 import {designFromQuery} from './commercial-utils.js';
-import {pathFor} from './routes.js';
+import {sitePathFor as pathFor} from './routes.js';
 import React,{useEffect,useRef,useState} from 'react';
 import {texts,services,W,opt} from './content';
 import {COMPANY as C} from './config';
@@ -46,6 +46,6 @@ export function QuoteWizard({lang}){
  {stage===0&&group(0)}{stage===1&&[1,2].map(group)}{stage===2&&[3,4,5].map(group)}
  {stage===3&&<><div className="brief-summary"><h3>{t.summary}</h3>{answers.map((v,i)=><div className="brief-line" key={i}><span>{t.groups[i]}</span><strong>{lbl(lang,i,v)}</strong></div>)}</div>
  <form className="wizard-form w-full" onSubmit={prepare}><Field state={person} setState={updatePerson} keyName="name" label={t.name} required/><Field state={person} setState={updatePerson} keyName="phone" label={t.phone} type="tel" required/><Field state={person} setState={updatePerson} keyName="email" label={t.emailLabel} type="email"/><Field state={person} setState={updatePerson} keyName="notes" label={t.notes} type="textarea"/><Consent state={person} setState={updatePerson} lang={lang}/><button className="btn dark" type="submit">{t.review}</button></form></>}
- </div><div className="wizard-controls">{stage>0&&<button className="btn secondary" type="button" onClick={()=>changeStage(stage-1)}>{t.previous}</button>}{stage<3&&<button className="btn dark" type="button" onClick={next}>{t.next}</button>}{error&&<p className="wizard-error" role="alert">{stage===3?(lang==='ar'?'يرجى إدخال اسم ورقم هاتف صالحين.':'Enter a valid name and phone number (7–15 digits).'):t.error}</p>}</div>
+ </div><div className="wizard-controls">{stage>0&&<button className="btn secondary" type="button" onClick={()=>changeStage(stage-1)}>{t.previous}</button>}{stage<3&&<button className="btn dark" type="button" onClick={next}>{t.next}</button>}{error&&<p className="wizard-error" role="alert">{stage===3?(lang==='ar'?'يرجى إدخال اسم ورقم هاتف صالحين.':'Enter a valid name and phone number (8–15 digits).'):t.error}</p>}</div>
  {msg&&<Result key={msg} msg={msg} lang={lang}/>}</div>;
 }

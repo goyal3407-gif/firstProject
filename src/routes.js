@@ -26,9 +26,9 @@ export const locations=(C.locations||[]).map(x=>({id:'area-'+x.slug,slug:x.slug,
 export const articles=[...guides,...solutions,...locations];
 export const routes=[...core.map(([id,slug,title,description,at,ad])=>({id,slug,kind:'core',en:{title,description},ar:{title:at,description:ad}})),...articles.map(a=>({...a,slug:(a.kind==='guide'?'guides/':a.kind==='solution'?'solutions/':'areas/')+a.slug}))];
 export const routeById=id=>routes.find(r=>r.id===id);
-const rawBase=(typeof process!=='undefined'&&process.env&&process.env.BASE_PATH)||(typeof import.meta!=='undefined'&&import.meta.env&&import.meta.env.BASE_URL)||'/';
-export const BASE=rawBase.endsWith('/')?rawBase:rawBase+'/';
-export function pathFor(lang,id){const r=routeById(id);return BASE+(lang==='ar'?'ar':'en')+'/'+(r?.slug?r.slug+'/':'');}
-export function link(lang,old){const m=/^([a-z]+)\.html(.*)$/.exec(old);return m?pathFor(lang,m[1])+m[2]:old;}
-export function parsePath(path){let p=path;if(BASE!=='/'&&p.startsWith(BASE))p='/'+p.slice(BASE.length);else if(BASE!=='/'&&p===BASE.slice(0,-1))p='/';const m=/^\/(en|ar)(?:\/(.*))?$/.exec(p);if(!m)return {lang:'en',page:(p==='/'||p==='')?'index':'404'};const slug=(m[2]||'').replace(/index\.html$/,'').replace(/\/$/,'');return {lang:m[1],page:routes.find(r=>r.slug===slug)?.id||'404'};}
+export function pathFor(lang,id){const r=routeById(id);return '/'+(lang==='ar'?'ar':'en')+'/'+(r?.slug?r.slug+'/':'');}
+export function basePath(path,base=C.deploymentBase){if(!/^\/(?:[A-Za-z0-9._-]+\/)*$/.test(base)||base.includes('..'))throw Error('Invalid deployment base');return base==='/'?path:base.slice(0,-1)+path;}
+export function sitePathFor(lang,id){return basePath(pathFor(lang,id));}
+export function link(lang,old){const m=/^([a-z]+)\.html(.*)$/.exec(old);return m?sitePathFor(lang,m[1])+m[2]:old;}
+export function parsePath(path){const base=C.deploymentBase;if(base!=='/'&&path.startsWith(base))path='/'+path.slice(base.length);const m=/^\/(en|ar)\/(.*)$/.exec(path);if(!m)return {lang:'en',page:['/','/index.html'].includes(path)?'index':'404'};const slug=m[2].replace(/index\.html$/,'').replace(/\/$/,'');return {lang:m[1],page:routes.find(r=>r.slug===slug)?.id||'404'};}
 export const languages=['en','ar'];

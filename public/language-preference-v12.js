@@ -1,1 +1,1 @@
-/* root opens English directly */
+(function(){try{if(localStorage.getItem('interior-language')==='ar'){const p=(location.pathname||'/').replace(/index\.html$/,'');location.replace(p.replace(/\/?$/,'/')+'ar/'+location.search+location.hash)}}catch(_){}})();

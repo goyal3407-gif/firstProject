@@ -1,6 +1,6 @@
 import React from 'react';
 import {COMPANY as C} from './config.js';
-import {pathFor} from './routes.js';
+import {sitePathFor as pathFor} from './routes.js';
 import {services} from './content.js';
 import {ConceptImage} from './showcase';
 const t=(l,a,b)=>l==='ar'?b:a;
