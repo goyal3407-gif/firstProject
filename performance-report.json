@@ -9,7 +9,7 @@
   "rows": [
     {
       "path": "/en/design-studio/",
-      "jsGzip": 106915,
+      "jsGzip": 106702,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -17,7 +17,7 @@
     },
     {
       "path": "/ar/design-studio/",
-      "jsGzip": 106915,
+      "jsGzip": 106702,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -25,7 +25,7 @@
     },
     {
       "path": "/en/catalogue/",
-      "jsGzip": 96530,
+      "jsGzip": 96317,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -33,7 +33,7 @@
     },
     {
       "path": "/ar/catalogue/",
-      "jsGzip": 96530,
+      "jsGzip": 96317,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -41,7 +41,7 @@
     },
     {
       "path": "/en/site-inspection/",
-      "jsGzip": 99568,
+      "jsGzip": 99505,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -49,7 +49,7 @@
     },
     {
       "path": "/ar/site-inspection/",
-      "jsGzip": 99568,
+      "jsGzip": 99505,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -57,7 +57,7 @@
     },
     {
       "path": "/en/project-assistant/",
-      "jsGzip": 97094,
+      "jsGzip": 96881,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -65,7 +65,7 @@
     },
     {
       "path": "/ar/project-assistant/",
-      "jsGzip": 97094,
+      "jsGzip": 96881,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -73,7 +73,7 @@
     },
     {
       "path": "/en/careers/",
-      "jsGzip": 96341,
+      "jsGzip": 96127,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -81,7 +81,7 @@
     },
     {
       "path": "/ar/careers/",
-      "jsGzip": 96341,
+      "jsGzip": 96127,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -89,7 +89,7 @@
     },
     {
       "path": "/en/terms/",
-      "jsGzip": 96598,
+      "jsGzip": 96385,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -97,7 +97,7 @@
     },
     {
       "path": "/ar/terms/",
-      "jsGzip": 96598,
+      "jsGzip": 96385,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -105,27 +105,23 @@
     },
     {
       "path": "/en/",
-      "jsGzip": 102591,
+      "jsGzip": 102358,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
-      "warnings": [
-        "JavaScript budget exceeded"
-      ]
+      "warnings": []
     },
     {
       "path": "/ar/",
-      "jsGzip": 102591,
+      "jsGzip": 102358,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
-      "warnings": [
-        "JavaScript budget exceeded"
-      ]
+      "warnings": []
     },
     {
       "path": "/en/services/",
-      "jsGzip": 96835,
+      "jsGzip": 96620,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -133,7 +129,7 @@
     },
     {
       "path": "/ar/services/",
-      "jsGzip": 96835,
+      "jsGzip": 96620,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -141,7 +137,7 @@
     },
     {
       "path": "/en/services/gypsum/",
-      "jsGzip": 101026,
+      "jsGzip": 100810,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -149,7 +145,7 @@
     },
     {
       "path": "/ar/services/gypsum/",
-      "jsGzip": 101026,
+      "jsGzip": 100810,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -157,7 +153,7 @@
     },
     {
       "path": "/en/services/false-ceilings/",
-      "jsGzip": 101088,
+      "jsGzip": 100873,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -165,7 +161,7 @@
     },
     {
       "path": "/ar/services/false-ceilings/",
-      "jsGzip": 101088,
+      "jsGzip": 100873,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -173,7 +169,7 @@
     },
     {
       "path": "/en/services/painting/",
-      "jsGzip": 101700,
+      "jsGzip": 101488,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -181,7 +177,7 @@
     },
     {
       "path": "/ar/services/painting/",
-      "jsGzip": 101700,
+      "jsGzip": 101488,
       "cssGzip": 22986,
       "jsFiles": 5,
       "cssFiles": 2,
@@ -189,7 +185,7 @@
     },
     {
       "path": "/en/projects/",
-      "jsGzip": 96511,
+      "jsGzip": 96296,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -197,7 +193,7 @@
     },
     {
       "path": "/ar/projects/",
-      "jsGzip": 96511,
+      "jsGzip": 96296,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -205,7 +201,7 @@
     },
     {
       "path": "/en/about/",
-      "jsGzip": 96903,
+      "jsGzip": 96688,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -213,7 +209,7 @@
     },
     {
       "path": "/ar/about/",
-      "jsGzip": 96903,
+      "jsGzip": 96688,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -221,7 +217,7 @@
     },
     {
       "path": "/en/contact/",
-      "jsGzip": 102087,
+      "jsGzip": 102024,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -229,7 +225,7 @@
     },
     {
       "path": "/ar/contact/",
-      "jsGzip": 102087,
+      "jsGzip": 102024,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -237,7 +233,7 @@
     },
     {
       "path": "/en/support/",
-      "jsGzip": 98730,
+      "jsGzip": 98635,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -245,7 +241,7 @@
     },
     {
       "path": "/ar/support/",
-      "jsGzip": 98730,
+      "jsGzip": 98635,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -253,7 +249,7 @@
     },
     {
       "path": "/en/guides/",
-      "jsGzip": 97088,
+      "jsGzip": 96874,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -261,7 +257,7 @@
     },
     {
       "path": "/ar/guides/",
-      "jsGzip": 97088,
+      "jsGzip": 96874,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -269,7 +265,7 @@
     },
     {
       "path": "/en/solutions/",
-      "jsGzip": 97088,
+      "jsGzip": 96874,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -277,7 +273,7 @@
     },
     {
       "path": "/ar/solutions/",
-      "jsGzip": 97088,
+      "jsGzip": 96874,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -285,7 +281,7 @@
     },
     {
       "path": "/en/tools/",
-      "jsGzip": 100692,
+      "jsGzip": 100478,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -293,7 +289,7 @@
     },
     {
       "path": "/ar/tools/",
-      "jsGzip": 100692,
+      "jsGzip": 100478,
       "cssGzip": 22986,
       "jsFiles": 4,
       "cssFiles": 2,
@@ -301,7 +297,7 @@
     },
     {
       "path": "/en/search/",
-      "jsGzip": 97189,
+      "jsGzip": 96976,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -309,7 +305,7 @@
     },
     {
       "path": "/ar/search/",
-      "jsGzip": 97189,
+      "jsGzip": 96976,
       "cssGzip": 22986,
       "jsFiles": 3,
       "cssFiles": 2,
@@ -317,7 +313,7 @@
     },
     {
       "path": "/en/privacy/",
-      "jsGzip": 96883,
+      "jsGzip": 96668,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -325,7 +321,7 @@
     },
     {
       "path": "/ar/privacy/",
-      "jsGzip": 96883,
+      "jsGzip": 96668,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -333,7 +329,7 @@
     },
     {
       "path": "/en/guides/gypsum-vs-cement-board/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -341,7 +337,7 @@
     },
     {
       "path": "/ar/guides/gypsum-vs-cement-board/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -349,7 +345,7 @@
     },
     {
       "path": "/en/guides/false-ceiling-planning/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -357,7 +353,7 @@
     },
     {
       "path": "/ar/guides/false-ceiling-planning/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -365,7 +361,7 @@
     },
     {
       "path": "/en/guides/paint-area-calculation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -373,7 +369,7 @@
     },
     {
       "path": "/ar/guides/paint-area-calculation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -381,7 +377,7 @@
     },
     {
       "path": "/en/guides/moisture-resistant-gypsum/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -389,7 +385,7 @@
     },
     {
       "path": "/ar/guides/moisture-resistant-gypsum/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -397,7 +393,7 @@
     },
     {
       "path": "/en/guides/office-partition-guide/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -405,7 +401,7 @@
     },
     {
       "path": "/ar/guides/office-partition-guide/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -413,7 +409,7 @@
     },
     {
       "path": "/en/guides/renovation-checklist/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -421,7 +417,7 @@
     },
     {
       "path": "/ar/guides/renovation-checklist/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -429,7 +425,7 @@
     },
     {
       "path": "/en/guides/paint-finish-comparison/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -437,7 +433,7 @@
     },
     {
       "path": "/ar/guides/paint-finish-comparison/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -445,7 +441,7 @@
     },
     {
       "path": "/en/guides/ceiling-lighting-guide/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -453,7 +449,7 @@
     },
     {
       "path": "/ar/guides/ceiling-lighting-guide/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -461,7 +457,7 @@
     },
     {
       "path": "/en/guides/quotation-cost-factors/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -469,7 +465,7 @@
     },
     {
       "path": "/ar/guides/quotation-cost-factors/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -477,7 +473,7 @@
     },
     {
       "path": "/en/guides/contractor-selection/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -485,7 +481,7 @@
     },
     {
       "path": "/ar/guides/contractor-selection/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -493,7 +489,7 @@
     },
     {
       "path": "/en/solutions/villas/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -501,7 +497,7 @@
     },
     {
       "path": "/ar/solutions/villas/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -509,7 +505,7 @@
     },
     {
       "path": "/en/solutions/offices/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -517,7 +513,7 @@
     },
     {
       "path": "/ar/solutions/offices/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -525,7 +521,7 @@
     },
     {
       "path": "/en/solutions/commercial/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -533,7 +529,7 @@
     },
     {
       "path": "/ar/solutions/commercial/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -541,7 +537,7 @@
     },
     {
       "path": "/en/services/wallpaper-installation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -549,7 +545,7 @@
     },
     {
       "path": "/ar/services/wallpaper-installation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -557,7 +553,7 @@
     },
     {
       "path": "/en/services/floor-wall-tiling/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -565,7 +561,7 @@
     },
     {
       "path": "/ar/services/floor-wall-tiling/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -573,7 +569,7 @@
     },
     {
       "path": "/en/services/carpentry-wood-flooring/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -581,7 +577,7 @@
     },
     {
       "path": "/ar/services/carpentry-wood-flooring/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -589,7 +585,7 @@
     },
     {
       "path": "/en/services/plumbing-sanitary/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -597,7 +593,7 @@
     },
     {
       "path": "/ar/services/plumbing-sanitary/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -605,7 +601,7 @@
     },
     {
       "path": "/en/services/ac-ventilation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -613,7 +609,7 @@
     },
     {
       "path": "/ar/services/ac-ventilation/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -621,7 +617,7 @@
     },
     {
       "path": "/en/services/electrical-fittings/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -629,7 +625,7 @@
     },
     {
       "path": "/ar/services/electrical-fittings/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -637,7 +633,7 @@
     },
     {
       "path": "/en/services/electromechanical-maintenance/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -645,7 +641,7 @@
     },
     {
       "path": "/ar/services/electromechanical-maintenance/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -653,7 +649,7 @@
     },
     {
       "path": "/en/services/plaster-works/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -661,7 +657,7 @@
     },
     {
       "path": "/ar/services/plaster-works/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -669,7 +665,7 @@
     },
     {
       "path": "/en/services/decorative-painting/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -677,7 +673,7 @@
     },
     {
       "path": "/ar/services/decorative-painting/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -685,7 +681,7 @@
     },
     {
       "path": "/en/services/building-maintenance/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -693,7 +689,7 @@
     },
     {
       "path": "/ar/services/building-maintenance/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -701,7 +697,7 @@
     },
     {
       "path": "/en/services/waterproofing/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -709,7 +705,7 @@
     },
     {
       "path": "/ar/services/waterproofing/",
-      "jsGzip": 96547,
+      "jsGzip": 96333,
       "cssGzip": 22986,
       "jsFiles": 2,
       "cssFiles": 2,
@@ -717,12 +713,11 @@
     }
   ],
   "hero": {
-    "mobile": 15756,
-    "desktop": 50349
+    "mobile": 48654,
+    "desktop": 171966
   },
   "warnings": [
-    "/en/: JavaScript budget exceeded",
-    "/ar/: JavaScript budget exceeded"
+    "Desktop hero budget exceeded"
   ],
   "note": "Compressed asset budgets, not Lighthouse or measured network timings."
 }
