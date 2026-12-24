@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-# Preview: every page carries noindex. This is not access control.
+# Owner review: HTML noindex,nofollow. Not private access control.
