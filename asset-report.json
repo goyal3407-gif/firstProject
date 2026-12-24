@@ -1,45 +1,45 @@
 {
   "hero": {
-    "original": 212384,
+    "original": 125365,
     "width": 1672,
-    "height": 941,
+    "height": 1254,
     "variants": {
-      "hero-400.webp": 11878,
-      "hero-400.avif": 7941,
-      "hero-800.webp": 37308,
-      "hero-800.avif": 25106,
-      "hero-1200.webp": 75950,
-      "hero-1200.avif": 52406,
-      "hero-1672.webp": 133062,
-      "hero-1672.avif": 92157
-    }
-  },
-  "finish": {
-    "original": 162006,
-    "width": 1672,
-    "height": 941,
-    "variants": {
-      "finish-400.webp": 4336,
-      "finish-400.avif": 3561,
-      "finish-800.webp": 14264,
-      "finish-800.avif": 12324,
-      "finish-1200.webp": 35502,
-      "finish-1200.avif": 30948,
-      "finish-1672.webp": 78014,
-      "finish-1672.avif": 64975
+      "hero-1200.avif": 30606,
+      "hero-1200.webp": 94024,
+      "hero-1672.avif": 50349,
+      "hero-1672.webp": 140512,
+      "hero-400.avif": 5221,
+      "hero-400.webp": 15744,
+      "hero-800.avif": 15756,
+      "hero-800.webp": 50842
     }
   },
   "partition": {
-    "original": 77160,
+    "original": 174281,
     "width": 867,
-    "height": 1300,
+    "height": 1541,
     "variants": {
-      "partition-400.webp": 12326,
-      "partition-400.avif": 9668,
-      "partition-800.webp": 38218,
-      "partition-800.avif": 29958,
-      "partition-867.webp": 47350,
-      "partition-867.avif": 35117
+      "partition-400.avif": 13220,
+      "partition-400.webp": 37518,
+      "partition-800.avif": 36189,
+      "partition-800.webp": 98112,
+      "partition-867.avif": 41214,
+      "partition-867.webp": 111004
+    }
+  },
+  "finish": {
+    "original": 117329,
+    "width": 1672,
+    "height": 940,
+    "variants": {
+      "finish-1200.avif": 21640,
+      "finish-1200.webp": 53008,
+      "finish-1672.avif": 34056,
+      "finish-1672.webp": 84820,
+      "finish-400.avif": 4272,
+      "finish-400.webp": 11026,
+      "finish-800.avif": 11656,
+      "finish-800.webp": 30234
     }
   }
 }

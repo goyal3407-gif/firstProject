@@ -1,4 +1,5 @@
 import {COMPANY as C} from './config.js';
+import {seoServices} from './seo-services.js';
 import {guides,solutions} from './editorial.js';
 const core=[
  ['design','design-studio','Interior design and finish studio','Explore an illustrative room, ceiling lighting, finishes and a configurable budget.','استوديو التصميم والتشطيبات','استكشف غرفة توضيحية وإضاءة السقف والتشطيبات والميزانية.'],
@@ -7,11 +8,11 @@ const core=[
  ['assistant','project-assistant','Guided interior project assistant','Find suitable interior services using a simple guided project finder.','مساعد المشروع الداخلي','اعثر على الخدمات المناسبة من خلال دليل المشروع.'],
  ['careers','careers','Careers and general interest','See whether general career enquiries are available; no current vacancies advertised.','الوظائف وإبداء الاهتمام','تحقق من توفر استفسارات التوظيف العامة دون وظائف معلنة.'],
  ['terms','terms','Website use and estimates','Read the limitations of project estimates, requests and design concepts.','استخدام الموقع والتقديرات','اقرأ حدود التقديرات والطلبات والتصاميم التوضيحية.'],
- ['index','','Interior finishing, gypsum & ceilings','Explore gypsum partitions, false ceilings and painting for residential and commercial interiors in the UAE.','التشطيبات الداخلية والجبس والأسقف','استكشف قواطع الجبس والأسقف المستعارة والدهان للمساحات السكنية والتجارية في الإمارات.'],
- ['services','services','Interior finishing services','Compare gypsum, false ceiling and painting services and prepare a project quotation request.','خدمات التشطيبات الداخلية','قارن خدمات الجبس والأسقف المستعارة والدهان وجهز طلب عرض سعر.'],
- ['gypsum','services/gypsum','Gypsum partitions & drywall','Explore partition systems, board layers and surface area planning for interior projects.','قواطع الجبس والجدران الجافة','استكشف أنظمة القواطع وطبقات الألواح وتخطيط مساحات الأسطح.'],
- ['ceilings','services/false-ceilings','False ceilings & lighting designs','Explore suspended ceiling concepts, cove lighting and ceiling area planning.','الأسقف المستعارة وتصميم الإضاءة','استكشف تصاميم الأسقف المستعارة والإضاءة المخفية وتخطيط المساحة.'],
- ['painting','services/painting','Interior painting & wall finishes','Compare paint colours and finishes, calculate surface area and prepare a painting request.','الدهان الداخلي وتشطيبات الجدران','قارن ألوان وتشطيبات الدهان واحسب مساحة السطح وجهز الطلب.'],
+ ['index','','Technical services, gypsum & interior fit-out in Dubai','Explore gypsum partitions, false ceilings and painting for residential and commercial interiors in the UAE.','التشطيبات الداخلية والجبس والأسقف','استكشف قواطع الجبس والأسقف المستعارة والدهان للمساحات السكنية والتجارية في الإمارات.'],
+ ['services','services','Technical and interior finishing services in Dubai','Compare gypsum, false ceiling and painting services and prepare a project quotation request.','خدمات التشطيبات الداخلية','قارن خدمات الجبس والأسقف المستعارة والدهان وجهز طلب عرض سعر.'],
+ ['gypsum','services/gypsum','Gypsum partitions & drywall in Dubai','Explore partition systems, board layers and surface area planning for interior projects.','قواطع الجبس والجدران الجافة في دبي','استكشف أنظمة القواطع وطبقات الألواح وتخطيط مساحات الأسطح.'],
+ ['ceilings','services/false-ceilings','False ceilings & lighting designs in Dubai','Explore suspended ceiling concepts, cove lighting and ceiling area planning.','الأسقف المستعارة وتصميم الإضاءة في دبي','استكشف تصاميم الأسقف المستعارة والإضاءة المخفية وتخطيط المساحة.'],
+ ['painting','services/painting','Interior painting & wall finishes in Dubai','Compare paint colours and finishes, calculate surface area and prepare a painting request.','الدهان الداخلي وتشطيبات الجدران في دبي','قارن ألوان وتشطيبات الدهان واحسب مساحة السطح وجهز الطلب.'],
  ['projects','projects','Interior project gallery','Explore clearly labelled architectural concepts and approved project photographs when available.','معرض المشاريع الداخلية','استكشف التصاميم المعمارية التوضيحية وصور المشاريع المعتمدة عند توفرها.'],
  ['about','about','Our finishing approach','Learn about planning, coordination, workmanship and the approach to project handover.','نهجنا في التشطيبات','تعرف على التخطيط والتنسيق وجودة العمل ونهج تسليم المشاريع.'],
  ['contact','contact','Request a project quotation','Prepare an interior finishing enquiry with service, location, scope and contact details.','اطلب عرض سعر لمشروعك','جهز استفسار تشطيبات داخلية بالخدمة والموقع والنطاق وبيانات التواصل.'],
@@ -23,8 +24,8 @@ const core=[
  ['privacy','privacy','Privacy & enquiry information','Learn how enquiry details are handled and when external email or messaging services are used.','الخصوصية ومعلومات الاستفسار','تعرف على معالجة بيانات الاستفسار واستخدام البريد والرسائل الخارجية.'],
 ];
 export const locations=(C.locations||[]).map(x=>({id:'area-'+x.slug,slug:x.slug,kind:'location',service:'gypsum',en:{title:`Interior finishing in ${x.name}`,description:x.description,sections:x.details},ar:{title:`التشطيبات الداخلية في ${x.nameAr}`,description:x.descriptionAr,sections:x.detailsAr}}));
-export const articles=[...guides,...solutions,...locations];
-export const routes=[...core.map(([id,slug,title,description,at,ad])=>({id,slug,kind:'core',en:{title,description},ar:{title:at,description:ad}})),...articles.map(a=>({...a,slug:(a.kind==='guide'?'guides/':a.kind==='solution'?'solutions/':'areas/')+a.slug}))];
+export const articles=[...guides,...solutions,...locations,...seoServices];
+export const routes=[...core.map(([id,slug,title,description,at,ad])=>({id,slug,kind:'core',en:{title,description},ar:{title:at,description:ad}})),...articles.map(a=>({...a,slug:(a.kind==='guide'?'guides/':a.kind==='solution'?'solutions/':a.kind==='service'?'services/':'areas/')+a.slug}))];
 export const routeById=id=>routes.find(r=>r.id===id);
 export function pathFor(lang,id){const r=routeById(id);return '/'+(lang==='ar'?'ar':'en')+'/'+(r?.slug?r.slug+'/':'');}
 export function basePath(path,base=C.deploymentBase){if(!/^\/(?:[A-Za-z0-9._-]+\/)*$/.test(base)||base.includes('..'))throw Error('Invalid deployment base');return base==='/'?path:base.slice(0,-1)+path;}

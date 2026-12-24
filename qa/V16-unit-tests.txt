@@ -1,0 +1,254 @@
+
+> uae-interior-works@15.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: detailed estimate calculates material waste, labour, extras and user tax
+ok 1 - detailed estimate calculates material waste, labour, extras and user tax
+  ---
+  duration_ms: 6.493615
+  type: 'test'
+  ...
+# Subtest: estimate ignores invalid negative and non-finite values
+ok 2 - estimate ignores invalid negative and non-finite values
+  ---
+  duration_ms: 0.959297
+  type: 'test'
+  ...
+# Subtest: design URL round trip and strict allowed values
+ok 3 - design URL round trip and strict allowed values
+  ---
+  duration_ms: 1.822288
+  type: 'test'
+  ...
+# Subtest: inspection date rejects past and impossible dates
+ok 4 - inspection date rejects past and impossible dates
+  ---
+  duration_ms: 1.003964
+  type: 'test'
+  ...
+# Subtest: commercial routes and theme presets
+ok 5 - commercial routes and theme presets
+  ---
+  duration_ms: 1.068581
+  type: 'test'
+  ...
+# Subtest: phone accepts plausible numbers and rejects punctuation-only input
+ok 6 - phone accepts plausible numbers and rejects punctuation-only input
+  ---
+  duration_ms: 3.950208
+  type: 'test'
+  ...
+# Subtest: trimmed input validation
+ok 7 - trimmed input validation
+  ---
+  duration_ms: 0.209066
+  type: 'test'
+  ...
+# Subtest: calculator handles dimensions and allowance
+ok 8 - calculator handles dimensions and allowance
+  ---
+  duration_ms: 2.763829
+  type: 'test'
+  ...
+# Subtest: WhatsApp links are encoded and invalid numbers rejected
+ok 9 - WhatsApp links are encoded and invalid numbers rejected
+  ---
+  duration_ms: 0.433264
+  type: 'test'
+  ...
+# Subtest: preview does not send email
+ok 10 - preview does not send email
+  ---
+  duration_ms: 1.919324
+  type: 'test'
+  ...
+# Subtest: configured email uses fixed template and public identifier; no dynamic recipient
+ok 11 - configured email uses fixed template and public identifier; no dynamic recipient
+  ---
+  duration_ms: 2.342783
+  type: 'test'
+  ...
+# Subtest: first visit stays on direct English homepage
+ok 12 - first visit stays on direct English homepage
+  ---
+  duration_ms: 2.043802
+  type: 'test'
+  ...
+# Subtest: saved Arabic switches directly to Arabic
+ok 13 - saved Arabic switches directly to Arabic
+  ---
+  duration_ms: 3.879622
+  type: 'test'
+  ...
+# Subtest: blocked storage stays on English homepage
+ok 14 - blocked storage stays on English homepage
+  ---
+  duration_ms: 0.811905
+  type: 'test'
+  ...
+# Subtest: Arabic preference preserves query and hash
+ok 15 - Arabic preference preserves query and hash
+  ---
+  duration_ms: 0.94833
+  type: 'test'
+  ...
+# Subtest: generated root mounts homepage without selection or refresh
+ok 16 - generated root mounts homepage without selection or refresh
+  ---
+  duration_ms: 1.148622
+  type: 'test'
+  ...
+# Subtest: route entry generation uses dedicated modules, all modules exist
+ok 17 - route entry generation uses dedicated modules, all modules exist
+  ---
+  duration_ms: 5.80189
+  type: 'test'
+  ...
+# Subtest: home page never imports the tools, design or quote route directly
+ok 18 - home page never imports the tools, design or quote route directly
+  ---
+  duration_ms: 1.669858
+  type: 'test'
+  ...
+# Subtest: adaptive motion and prefetch respect data saver and same origin
+ok 19 - adaptive motion and prefetch respect data saver and same origin
+  ---
+  duration_ms: 1.023815
+  type: 'test'
+  ...
+# Subtest: all responsive image variants exist and mobile AVIF hero is smaller than original
+ok 20 - all responsive image variants exist and mobile AVIF hero is smaller than original
+  ---
+  duration_ms: 1.017284
+  type: 'test'
+  ...
+# Subtest: quantity worksheet calculates flat ceiling and net walls
+ok 21 - quantity worksheet calculates flat ceiling and net walls
+  ---
+  duration_ms: 1.611971
+  type: 'test'
+  ...
+# Subtest: invalid dimensions and unrealistic openings are rejected
+ok 22 - invalid dimensions and unrealistic openings are rejected
+  ---
+  duration_ms: 1.792934
+  type: 'test'
+  ...
+# Subtest: board storage bounded and sanitized
+ok 23 - board storage bounded and sanitized
+  ---
+  duration_ms: 1.427203
+  type: 'test'
+  ...
+# Subtest: all expanded services have EN/AR content and quote selection
+ok 24 - all expanded services have EN/AR content and quote selection
+  ---
+  duration_ms: 5.046952
+  type: 'test'
+  ...
+# Subtest: client reference photos exist, no false approvals or unsupported locations
+ok 25 - client reference photos exist, no false approvals or unsupported locations
+  ---
+  duration_ms: 0.623911
+  type: 'test'
+  ...
+# Subtest: every bilingual route round trips uniquely
+ok 26 - every bilingual route round trips uniquely
+  ---
+  duration_ms: 5.148045
+  type: 'test'
+  ...
+# Subtest: legacy links preserve query and hash within language
+ok 27 - legacy links preserve query and hash within language
+  ---
+  duration_ms: 0.482708
+  type: 'test'
+  ...
+# Subtest: preview SEO is safe and does not advertise placeholder URLs
+ok 28 - preview SEO is safe and does not advertise placeholder URLs
+  ---
+  duration_ms: 2.171315
+  type: 'test'
+  ...
+# Subtest: launch checks real origin, bilingual names and contact details
+ok 29 - launch checks real origin, bilingual names and contact details
+  ---
+  duration_ms: 0.679435
+  type: 'test'
+  ...
+# Subtest: language, wizard and services coverage
+ok 30 - language, wizard and services coverage
+  ---
+  duration_ms: 0.288054
+  type: 'test'
+  ...
+# Subtest: live metadata, reciprocal alternates, schema and sitemap with fixture configuration
+ok 31 - live metadata, reciprocal alternates, schema and sitemap with fixture configuration
+  ---
+  duration_ms: 20.924059
+  type: 'test'
+  ...
+# Subtest: budget estimate uses user rates and allowance only on materials
+ok 32 - budget estimate uses user rates and allowance only on materials
+  ---
+  duration_ms: 1.561876
+  type: 'test'
+  ...
+# Subtest: partition areas sum to total
+ok 33 - partition areas sum to total
+  ---
+  duration_ms: 0.219731
+  type: 'test'
+  ...
+# Subtest: global search finds bilingual content and handles no match
+ok 34 - global search finds bilingual content and handles no match
+  ---
+  duration_ms: 9.27528
+  type: 'test'
+  ...
+# Subtest: GitHub Pages base maps runtime links and root correctly
+ok 35 - GitHub Pages base maps runtime links and root correctly
+  ---
+  duration_ms: 3.987735
+  type: 'test'
+  ...
+# Subtest: Arabic variants and English construction aliases
+ok 36 - Arabic variants and English construction aliases
+  ---
+  duration_ms: 7.254001
+  type: 'test'
+  ...
+# Subtest: numeric input limits reject empty, negative, impossible and infinite values
+ok 37 - numeric input limits reject empty, negative, impossible and infinite values
+  ---
+  duration_ms: 0.670532
+  type: 'test'
+  ...
+# Subtest: date bound and phone validation
+ok 38 - date bound and phone validation
+  ---
+  duration_ms: 0.909481
+  type: 'test'
+  ...
+# Subtest: Arabic BOQ includes translated quantities and no fabricated quote
+ok 39 - Arabic BOQ includes translated quantities and no fabricated quote
+  ---
+  duration_ms: 2.430645
+  type: 'test'
+  ...
+# Subtest: launch blocked without approvals, matching base and verified contact
+ok 40 - launch blocked without approvals, matching base and verified contact
+  ---
+  duration_ms: 0.989983
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 586.402646

@@ -1,0 +1,10 @@
+
+> uae-interior-works@15.0.0 build
+> npm run prepare:pages && vite build && vite build --config vite.ssr.config.js && node scripts/prerender.mjs && node scripts/verify.mjs && node scripts/pwa.mjs && node scripts/performance-budget.mjs
+
+
+> uae-interior-works@15.0.0 prepare:pages
+> node scripts/generate.mjs
+
+88 bilingual pages generated; indexing disabled (preview)
+sh: 1: vite: not found

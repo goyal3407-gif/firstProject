@@ -21,3 +21,14 @@ body:has(.nav nav.open) .v15-contact{display:none!important}
 @media print{body[data-print-brief] *{visibility:hidden!important}body[data-print-brief] .wizard-result,body[data-print-brief] .wizard-result *{visibility:visible!important}body[data-print-brief] .wizard-result{position:absolute!important;inset:0!important;margin:0!important;padding:24px!important;width:100%!important;color:#222!important;background:#fff!important}body[data-print-brief] .wizard-result .result-actions{display:none!important}body[data-print-brief] .wizard-result pre{white-space:pre-wrap!important;overflow-wrap:anywhere!important;color:#222!important}}
 
 .v15-scope-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}.v15-scope-grid article{min-width:0;border-top:1px solid #d6cec0;padding-block:20px}.v15-scope-grid h3{font-size:clamp(21px,2vw,28px);line-height:1.25}.v15-scope-grid p{line-height:1.65;max-width:65ch}@media(max-width:760px){.v15-scope-grid{grid-template-columns:1fr;gap:12px}}
+
+.foot-contact-stack{display:grid;gap:8px;margin-top:16px}
+.foot-contact-stack a,.foot-contact-stack span{font-size:14px;line-height:1.5}
+.foot-contact-stack strong{color:inherit}
+#brand-logo{object-fit:contain}
+@media(max-width:760px){
+  .foot-brand>img{max-width:180px!important}
+}
+
+#brand-name{font-weight:650;letter-spacing:.045em;line-height:1.2;max-width:210px;overflow-wrap:anywhere} .foot-brand{min-width:0}.foot-contact-stack{overflow-wrap:anywhere}.seo-case-studies{margin-block:24px}.seo-case-studies article{min-width:0}
+@media(max-width:760px){#brand-name{max-width:150px;line-height:1.2;font-size:10px}.nav .brand{min-width:0}.nav .brand img{width:34px;height:34px}}

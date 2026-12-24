@@ -1,0 +1,457 @@
+{
+  "checked": 88,
+  "uniqueTitles": 88,
+  "photos": 11,
+  "liveIndexing": false,
+  "launchBlockers": [
+    "liveMode=true",
+    "renewed licence verification",
+    "owner launch approval",
+    "verified content approval",
+    "verified delivery test",
+    "owner approved service areas must match public service areas"
+  ],
+  "scope": "Generated source metadata and configured assets; not rendered DOM, HTTP, rankings or GSC data",
+  "rows": [
+    {
+      "path": "/firstProject/en/design-studio/",
+      "title": "Interior design and finish studio | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/design-studio/",
+      "title": "استوديو التصميم والتشطيبات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/catalogue/",
+      "title": "Interior finishing service catalogue | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/catalogue/",
+      "title": "كتالوج خدمات التشطيبات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/site-inspection/",
+      "title": "Request a site inspection | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/site-inspection/",
+      "title": "طلب معاينة الموقع | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/project-assistant/",
+      "title": "Guided interior project assistant | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/project-assistant/",
+      "title": "مساعد المشروع الداخلي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/careers/",
+      "title": "Careers and general interest | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/careers/",
+      "title": "الوظائف وإبداء الاهتمام | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/terms/",
+      "title": "Website use and estimates | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/terms/",
+      "title": "استخدام الموقع والتقديرات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/",
+      "title": "Technical services, gypsum &amp; interior fit-out in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/",
+      "title": "التشطيبات الداخلية والجبس والأسقف | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/services/",
+      "title": "Technical and interior finishing services in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/services/",
+      "title": "خدمات التشطيبات الداخلية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/services/gypsum/",
+      "title": "Gypsum partitions &amp; drywall in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/services/gypsum/",
+      "title": "قواطع الجبس والجدران الجافة في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/services/false-ceilings/",
+      "title": "False ceilings &amp; lighting designs in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/services/false-ceilings/",
+      "title": "الأسقف المستعارة وتصميم الإضاءة في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/services/painting/",
+      "title": "Interior painting &amp; wall finishes in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/services/painting/",
+      "title": "الدهان الداخلي وتشطيبات الجدران في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/projects/",
+      "title": "Interior project gallery | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/projects/",
+      "title": "معرض المشاريع الداخلية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/about/",
+      "title": "Our finishing approach | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/about/",
+      "title": "نهجنا في التشطيبات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/contact/",
+      "title": "Request a project quotation | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/contact/",
+      "title": "اطلب عرض سعر لمشروعك | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/support/",
+      "title": "Customer support &amp; feedback | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/support/",
+      "title": "دعم العملاء والملاحظات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/guides/",
+      "title": "Interior finishing planning guides | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/guides/",
+      "title": "أدلة تخطيط التشطيبات الداخلية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/solutions/",
+      "title": "Interior solutions by property type | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/solutions/",
+      "title": "حلول داخلية حسب نوع العقار | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/tools/",
+      "title": "Interior design and project planning tools | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/tools/",
+      "title": "أدوات تصميم وتخطيط المشاريع | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/search/",
+      "title": "Search interior finishing services and guides | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/search/",
+      "title": "ابحث عن خدمات وأدلة التشطيبات | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/privacy/",
+      "title": "Privacy &amp; enquiry information | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/ar/privacy/",
+      "title": "الخصوصية ومعلومات الاستفسار | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "core"
+    },
+    {
+      "path": "/firstProject/en/guides/gypsum-vs-cement-board/",
+      "title": "Gypsum board vs cement board | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/gypsum-vs-cement-board/",
+      "title": "ألواح الجبس أم الألواح الأسمنتية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/false-ceiling-planning/",
+      "title": "False ceiling planning for villas | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/false-ceiling-planning/",
+      "title": "تخطيط الأسقف المستعارة للفلل | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/paint-area-calculation/",
+      "title": "How to calculate wall painting area | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/paint-area-calculation/",
+      "title": "كيفية حساب مساحة دهان الجدران | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/moisture-resistant-gypsum/",
+      "title": "Moisture-resistant gypsum boards | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/moisture-resistant-gypsum/",
+      "title": "ألواح الجبس المقاومة للرطوبة | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/office-partition-guide/",
+      "title": "Office partition planning guide | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/office-partition-guide/",
+      "title": "دليل تخطيط قواطع المكاتب | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/renovation-checklist/",
+      "title": "Interior renovation planning checklist | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/renovation-checklist/",
+      "title": "قائمة تخطيط التجديد الداخلي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/paint-finish-comparison/",
+      "title": "Matte, satin and gloss paint finishes | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/paint-finish-comparison/",
+      "title": "مقارنة الدهان المطفي والساتان واللامع | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/ceiling-lighting-guide/",
+      "title": "Ceiling lighting design guide | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/ceiling-lighting-guide/",
+      "title": "دليل تصميم إضاءة الأسقف | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/quotation-cost-factors/",
+      "title": "What affects interior finishing costs in the UAE? | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/quotation-cost-factors/",
+      "title": "ما العوامل المؤثرة في تكاليف التشطيبات في الإمارات؟ | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/guides/contractor-selection/",
+      "title": "How to choose an interior contractor | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/ar/guides/contractor-selection/",
+      "title": "كيفية اختيار مقاول التشطيبات الداخلية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "guide"
+    },
+    {
+      "path": "/firstProject/en/solutions/villas/",
+      "title": "Villa interior finishing | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/ar/solutions/villas/",
+      "title": "تشطيبات الفلل | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/en/solutions/offices/",
+      "title": "Office interior finishing | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/ar/solutions/offices/",
+      "title": "تشطيبات المكاتب | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/en/solutions/commercial/",
+      "title": "Commercial interior finishing | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/ar/solutions/commercial/",
+      "title": "التشطيبات التجارية | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "solution"
+    },
+    {
+      "path": "/firstProject/en/services/wallpaper-installation/",
+      "title": "Wallpaper installation in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/wallpaper-installation/",
+      "title": "تركيب ورق الجدران في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/floor-wall-tiling/",
+      "title": "Floor and wall tiling in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/floor-wall-tiling/",
+      "title": "تركيب بلاط الأرضيات والجدران في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/carpentry-wood-flooring/",
+      "title": "Carpentry and wood flooring in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/carpentry-wood-flooring/",
+      "title": "النجارة والأرضيات الخشبية في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/plumbing-sanitary/",
+      "title": "Plumbing and sanitary installation in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/plumbing-sanitary/",
+      "title": "تركيب الأدوات والتمديدات الصحية في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/ac-ventilation/",
+      "title": "AC installation and ventilation in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/ac-ventilation/",
+      "title": "تركيب وصيانة التكييف والتهوية في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/electrical-fittings/",
+      "title": "Electrical fittings repair and maintenance in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/electrical-fittings/",
+      "title": "إصلاح وصيانة التركيبات الكهربائية في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/electromechanical-maintenance/",
+      "title": "Electromechanical installation and maintenance in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/electromechanical-maintenance/",
+      "title": "تركيب وصيانة المعدات الكهروميكانيكية في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/plaster-works/",
+      "title": "Plaster works in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/plaster-works/",
+      "title": "أعمال البلاستر في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/decorative-painting/",
+      "title": "Decorative and spray painting in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/decorative-painting/",
+      "title": "الدهانات الديكورية ودهانات الرش في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/building-maintenance/",
+      "title": "Building maintenance enquiries in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/building-maintenance/",
+      "title": "استفسارات صيانة المباني في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/en/services/waterproofing/",
+      "title": "Waterproofing enquiries in Dubai | Abdul Halim Mohammed Technical Services Est.",
+      "kind": "service"
+    },
+    {
+      "path": "/firstProject/ar/services/waterproofing/",
+      "title": "استفسارات أعمال العزل المائي في دبي | مؤسسة عبدالحليم محمد للخدمات الفنية",
+      "kind": "service"
+    }
+  ]
+}
