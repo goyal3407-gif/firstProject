@@ -1,45 +1,33 @@
 {
   "hero": {
-    "original": 125365,
-    "width": 1672,
-    "height": 1254,
     "variants": {
-      "hero-1200.avif": 30606,
-      "hero-1200.webp": 94024,
-      "hero-1672.avif": 50349,
-      "hero-1672.webp": 140512,
-      "hero-400.avif": 5221,
-      "hero-400.webp": 15744,
-      "hero-800.avif": 15756,
-      "hero-800.webp": 50842
+      "hero-400.webp": 12990,
+      "hero-800.webp": 42100,
+      "hero-1200.webp": 84754,
+      "hero-1672.webp": 145928
     }
   },
-  "partition": {
-    "original": 174281,
-    "width": 867,
-    "height": 1541,
+  "ceilings": {
     "variants": {
-      "partition-400.avif": 13220,
-      "partition-400.webp": 37518,
-      "partition-800.avif": 36189,
-      "partition-800.webp": 98112,
-      "partition-867.avif": 41214,
-      "partition-867.webp": 111004
+      "ceilings-400.webp": 12406,
+      "ceilings-800.webp": 38118,
+      "ceilings-1200.webp": 75804,
+      "ceilings-1672.webp": 127638
     }
   },
-  "finish": {
-    "original": 117329,
-    "width": 1672,
-    "height": 940,
+  "gypsum": {
     "variants": {
-      "finish-1200.avif": 21640,
-      "finish-1200.webp": 53008,
-      "finish-1672.avif": 34056,
-      "finish-1672.webp": 84820,
-      "finish-400.avif": 4272,
-      "finish-400.webp": 11026,
-      "finish-800.avif": 11656,
-      "finish-800.webp": 30234
+      "gypsum-400.webp": 38920,
+      "gypsum-800.webp": 106002,
+      "gypsum-867.webp": 117802
+    }
+  },
+  "painting": {
+    "variants": {
+      "painting-400.webp": 8108,
+      "painting-800.webp": 24488,
+      "painting-1200.webp": 47342,
+      "painting-1672.webp": 76946
     }
   }
 }

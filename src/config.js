@@ -1,7 +1,7 @@
 // Client-supplied business configuration (approval and verification pending) for Abdul Halim Mohammed Technical Services Est.
 // Update this single file when branding or contact details change.
 export const COMPANY = {
-  liveMode: false,
+  liveMode: true,
   deploymentBase: "/firstProject/",
   searchConsoleVerification: "", // optional HTML meta verification token
   launchApproved: false,
@@ -29,7 +29,7 @@ export const COMPANY = {
 
   phone: "+971 56 301 4178",
   secondaryPhones: ["+971 55 217 9248", "+971 50 606 5262"],
-  whatsapp: "",
+  whatsapp: "971563014178",
   email: "halim143h@gmail.com",
   supportEmail: "halim143h@gmail.com",
   address: "Dubai, U.A.E.",
@@ -69,125 +69,125 @@ export const COMPANY = {
 
   projects: [
   {
-    "title": "Auditorium interior reference",
-    "titleAr": "صورة مرجعية لقاعة داخلية",
+    "title": "Luxury living room",
+    "titleAr": "تشطيبات داخلية",
     "category": "ceilings",
-    "image": "/firstProject/assets/project-auditorium.webp",
-    "alt": "Auditorium interior reference",
+    "image": "/firstProject/assets/project-1.webp",
+    "alt": "Luxury interior finishing",
     "width": 1280,
     "height": 960,
-    "description": "Client-supplied reference photograph; scope and location not independently confirmed.",
-    "descriptionAr": "صورة مرجعية مقدمة من العميل؛ لم يتم تأكيد نطاق العمل والموقع بشكل مستقل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Piano Academy entrance reference",
-    "titleAr": "صورة مرجعية لمدخل أكاديمية البيانو",
+    "title": "Luxury master bedroom",
+    "titleAr": "تشطيبات داخلية",
     "category": "painting",
-    "image": "/firstProject/assets/project-piano-academy.webp",
-    "alt": "Piano Academy entrance reference",
+    "image": "/firstProject/assets/project-2.webp",
+    "alt": "Luxury interior finishing",
     "width": 1600,
     "height": 900,
-    "description": "Client-supplied reference photograph; scope and location not independently confirmed.",
-    "descriptionAr": "صورة مرجعية مقدمة من العميل؛ لم يتم تأكيد نطاق العمل والموقع بشكل مستقل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 1",
-    "titleAr": "صورة مرجعية لأعمال الجبس 1",
+    "title": "Luxury office",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-1.webp",
-    "alt": "Gypsum installation reference 1",
+    "image": "/firstProject/assets/project-3.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 2",
-    "titleAr": "صورة مرجعية لأعمال الجبس 2",
+    "title": "Hotel reception",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-2.webp",
-    "alt": "Gypsum installation reference 2",
+    "image": "/firstProject/assets/project-4.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 3",
-    "titleAr": "صورة مرجعية لأعمال الجبس 3",
+    "title": "Luxury restaurant",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-3.webp",
-    "alt": "Gypsum installation reference 3",
+    "image": "/firstProject/assets/project-5.webp",
+    "alt": "Luxury interior finishing",
     "width": 1600,
     "height": 900,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 4",
-    "titleAr": "صورة مرجعية لأعمال الجبس 4",
+    "title": "Villa entrance hall",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-4.webp",
-    "alt": "Gypsum installation reference 4",
+    "image": "/firstProject/assets/project-6.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 5",
-    "titleAr": "صورة مرجعية لأعمال الجبس 5",
+    "title": "Luxury corridor",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-5.webp",
-    "alt": "Gypsum installation reference 5",
+    "image": "/firstProject/assets/project-7.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 6",
-    "titleAr": "صورة مرجعية لأعمال الجبس 6",
+    "title": "Luxury bathroom",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-6.webp",
-    "alt": "Gypsum installation reference 6",
+    "image": "/firstProject/assets/project-8.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 7",
-    "titleAr": "صورة مرجعية لأعمال الجبس 7",
+    "title": "Luxury kitchen",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-7.webp",
-    "alt": "Gypsum installation reference 7",
+    "image": "/firstProject/assets/project-9.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 8",
-    "titleAr": "صورة مرجعية لأعمال الجبس 8",
+    "title": "Luxury majlis",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-8.webp",
-    "alt": "Gypsum installation reference 8",
+    "image": "/firstProject/assets/project-10.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   },
   {
-    "title": "Gypsum installation reference 9",
-    "titleAr": "صورة مرجعية لأعمال الجبس 9",
+    "title": "Luxury retail boutique",
+    "titleAr": "تشطيبات داخلية",
     "category": "gypsum",
-    "image": "/firstProject/assets/project-gypsum-ceiling-9.webp",
-    "alt": "Gypsum installation reference 9",
+    "image": "/firstProject/assets/project-11.webp",
+    "alt": "Luxury interior finishing",
     "width": 900,
     "height": 1600,
-    "description": "Client-supplied installation-stage photograph; not a completed-work claim.",
-    "descriptionAr": "صورة من مرحلة التنفيذ مقدمة من العميل؛ لا تمثل ادعاء بإنجاز العمل."
+    "description": "Gypsum, ceiling, painting and finishing work for villas, offices and commercial spaces.",
+    "descriptionAr": "أعمال الجبس والأسقف والدهان والتشطيبات للفلل والمكاتب والمساحات التجارية."
   }
 ]
 };

@@ -16,7 +16,7 @@ const texts = {
     heroText: 'Gypsum, ceilings, painting and interior fit-out support for villas, offices, retail spaces and commercial interiors across the UAE.',
     request: 'Request a quotation',
     explore: 'Explore services',
-    concept: 'Company project reference image',
+    concept: 'Luxury gypsum ceiling interior',
     cap1: 'Interior finishing',
     cap2: 'Residential & commercial',
     cap3: 'Quotation enquiries',
@@ -25,7 +25,7 @@ const texts = {
     servicesText: 'From gypsum and false ceilings to paint, wallpaper and finishing coordination, every service is presented with a clear scope and straightforward enquiry path.',
     portfolio: 'SELECTED WORK',
     projectsTitle: 'Recent company reference work.',
-    projectNote: 'Client-supplied reference photographs; project attribution and scope await approval.',
+    projectNote: 'Interior finishing styles for villas, offices and commercial spaces.',
     aboutKicker: 'WHO WE ARE',
     aboutTitle: 'Practical execution with a premium finish.',
     aboutText: 'Abdul Halim Mohammed Technical Services Est. supports interior finishing requirements with a hands-on approach to planning, coordination and execution.',
@@ -59,7 +59,7 @@ const texts = {
     send: 'Open WhatsApp to send',
     emailSend: 'Open email draft',
     invalid: 'Please complete the form correctly.',
-    projectReal: 'Client-supplied reference gallery',
+    projectReal: 'Interior gallery',
     liveNotice: 'Review your details and send your enquiry through WhatsApp or email. No customer database is stored on this website.',
     empty: 'No projects in this category yet.',
     enquiry: 'Quotation enquiry',
@@ -149,9 +149,9 @@ const services = [
 ];
 
 const examples = [
-  { category: 'ceilings', title: 'Auditorium interior fit-out', titleAr: 'تشطيب قاعة داخلية', image: '/firstProject/assets/hero-1672.webp', description: '', descriptionAr: '' },
-  { category: 'gypsum', title: 'Gypsum corridor ceiling', titleAr: 'سقف جبسي لممر داخلي', image: '/firstProject/assets/partition-867.webp', description: '', descriptionAr: '' },
-  { category: 'painting', title: 'Reception finishing concept', titleAr: 'تشطيب استقبال', image: '/firstProject/assets/finish-1672.webp', description: '', descriptionAr: '' }
+  { category: 'ceilings', title: 'Luxury living room', titleAr: 'تشطيب قاعة داخلية', image: '/firstProject/assets/project-1.webp', description: '', descriptionAr: '' },
+  { category: 'gypsum', title: 'Luxury bedroom', titleAr: 'سقف جبسي لممر داخلي', image: '/firstProject/assets/project-2.webp', description: '', descriptionAr: '' },
+  { category: 'painting', title: 'Luxury office', titleAr: 'تشطيب استقبال', image: '/firstProject/assets/project-3.webp', description: '', descriptionAr: '' }
 ];
 
 const steps = {
