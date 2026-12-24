@@ -1,0 +1,1 @@
+const a=(e,t,i)=>e!=null&&String(e).trim()!==""&&Number.isFinite(Number(e))&&Number(e)>=t&&Number(e)<=i,r=(e,t)=>a(e,.1,100)&&a(t,.1,100),d=(e,t,i,n)=>a(e,.1,1e4)&&a(t,0,5e3)&&a(i,0,5e3)&&a(n,0,30),s=e=>d(e.area,e.material,e.labour,e.waste)&&a(e.extras,0,1e6)&&a(e.tax,0,100);export{r as a,s as d};
